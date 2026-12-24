@@ -16,6 +16,7 @@ from datetime import date
 from client_holdings.aum import monthly_aum
 from client_holdings.clean import clean_holdings, clean_nav
 from client_holdings.config import REPORT_DATE
+from client_holdings.dashboard import run as build_dashboard
 from client_holdings.ingest import load_holdings, load_nav, load_product
 from client_holdings.net_flow import monthly_net_flow
 from client_holdings.revenue import monthly_revenue
@@ -24,7 +25,7 @@ from client_holdings.transform import transform_holdings, transform_nav
 
 
 def run(report_date: str) -> None:
-    """Run ingest, clean, transform and metrics; save the figures; print totals."""
+    """Run ingest, clean, transform and metrics; save the figures and dashboard."""
     df_nav = load_nav()
     df_holdings = load_holdings()
     df_product = load_product()
@@ -47,11 +48,8 @@ def run(report_date: str) -> None:
 
     save_figures(df_aum, metric="aum")
     save_figures(df_revenue, metric="revenue")
-    save_figures(df_net_flow, metric="netflow")
-
-    print("aum:" + str(df_aum.aum_usd.sum()))
-    print("rev:" + str(df_revenue.revenue_usd.sum()))
-    print("net:" + str(df_net_flow.net_flow_usd.sum()))
+    save_figures(df_net_flow, metric="net_flow")
+    build_dashboard(df_aum, df_revenue, df_net_flow, report_date=report_date)
 
 
 QUARTER_ENDS = {(3, 31), (6, 30), (9, 30), (12, 31)}
