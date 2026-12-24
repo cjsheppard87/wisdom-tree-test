@@ -5,10 +5,14 @@ overlapping reports (latest wins), set its status, then apply the WCLD split.
 NAV: apply the WCLD split and fill to one value per calendar day.
 """
 
+import logging
+
 import numpy as np
 import pandas as pd
 
 from client_holdings.config import WCLD_STOCK_SPLIT
+
+logger = logging.getLogger(__name__)
 
 KEYS = ["client", "ticker", "date"]
 
@@ -237,6 +241,12 @@ def transform_holdings(
     df = _fill_missing_months(df, as_of_date)
     df = _clean_status(df)
     df = _split_adjusted_wcld_values(df)
+    status_counts = df["holdings_status"].value_counts()
+    logger.info(
+        "Holdings status as of %s: %s",
+        pd.Timestamp(as_of_date).date(),
+        ", ".join(f"{status}={count}" for status, count in status_counts.items()),
+    )
     return df.sort_values(KEYS).reset_index(drop=True)
 
 
@@ -282,4 +292,6 @@ def transform_nav(df: pd.DataFrame) -> pd.DataFrame:
         Columns ``wt_id``, ``date``, ``nav``, ``nav_cleaned`` and ``nav_status``.
     """
     df = _split_adjust_wcld_nav(df)
-    return _fill_missing_nav_dates(df)
+    df = _fill_missing_nav_dates(df)
+    logger.info("Added missing NAV rows, including weekends, as 'estimated'")
+    return df

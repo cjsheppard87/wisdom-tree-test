@@ -1,481 +1,481 @@
-client,product_name,month,revenue,holdings_status
-Client1,WisdomTree Brent Crude Oil,2023-01,8602052.641938929,reported
+client,product_name,month,revenue_usd,holdings_status
+Client1,WisdomTree Brent Crude Oil,2023-01,8602052.641938925,reported
 Client1,WisdomTree Brent Crude Oil,2023-02,6656656.018311431,reported
-Client1,WisdomTree Brent Crude Oil,2023-03,6562153.49496413,reported
-Client1,WisdomTree Brent Crude Oil,2023-04,5713592.630016217,reported
-Client1,WisdomTree Brent Crude Oil,2023-05,5272131.71877672,revised
+Client1,WisdomTree Brent Crude Oil,2023-03,6562153.494964131,reported
+Client1,WisdomTree Brent Crude Oil,2023-04,5713592.630016216,reported
+Client1,WisdomTree Brent Crude Oil,2023-05,5272131.718776718,revised
 Client1,WisdomTree Brent Crude Oil,2023-06,4994383.134980411,reported
 Client1,WisdomTree Brent Crude Oil,2023-07,5638324.56475013,reported
-Client1,WisdomTree Brent Crude Oil,2023-08,5207399.55071481,reported
-Client1,WisdomTree Brent Crude Oil,2023-09,4621167.582878413,reported
+Client1,WisdomTree Brent Crude Oil,2023-08,5207399.550714812,reported
+Client1,WisdomTree Brent Crude Oil,2023-09,4621167.582878412,reported
 Client1,WisdomTree Brent Crude Oil,2023-10,4491832.7409777045,reported
-Client1,WisdomTree Brent Crude Oil,2023-11,4294821.552025489,reported
+Client1,WisdomTree Brent Crude Oil,2023-11,4294821.5520254895,reported
 Client1,WisdomTree Brent Crude Oil,2023-12,3847332.618413418,reported
-Client1,WisdomTree Brent Crude Oil,2024-01,3545474.319604602,revised
-Client1,WisdomTree Brent Crude Oil,2024-02,3061481.2086485173,revised
+Client1,WisdomTree Brent Crude Oil,2024-01,3545474.3196046026,revised
+Client1,WisdomTree Brent Crude Oil,2024-02,3061481.2086485177,revised
 Client1,WisdomTree Brent Crude Oil,2024-03,3643593.631906516,reported
-Client1,WisdomTree Brent Crude Oil,2024-04,3521410.475726016,reported
+Client1,WisdomTree Brent Crude Oil,2024-04,3521410.475726017,reported
 Client1,WisdomTree Brent Crude Oil,2024-05,2825790.4099925505,revised
-Client1,WisdomTree Brent Crude Oil,2024-06,2984753.2649467685,revised
+Client1,WisdomTree Brent Crude Oil,2024-06,2984753.264946768,revised
 Client1,WisdomTree Brent Crude Oil,2024-07,2795561.7987291343,reported
-Client1,WisdomTree Brent Crude Oil,2024-08,2215244.3182940213,reported
+Client1,WisdomTree Brent Crude Oil,2024-08,2215244.318294021,reported
 Client1,WisdomTree Brent Crude Oil,2024-09,1904760.1600772378,reported
 Client1,WisdomTree Brent Crude Oil,2024-10,1882670.3928919414,reported
-Client1,WisdomTree Brent Crude Oil,2024-11,1596079.5058674011,reported
-Client1,WisdomTree Brent Crude Oil,2024-12,1616741.6531325092,rolled_forward
-Client1,WisdomTree WTI Crude Oil,2023-01,635183.8913982179,reported
+Client1,WisdomTree Brent Crude Oil,2024-11,1596079.5058674016,reported
+Client1,WisdomTree Brent Crude Oil,2024-12,1616741.653132509,rolled_forward
+Client1,WisdomTree WTI Crude Oil,2023-01,635183.8913982178,reported
 Client1,WisdomTree WTI Crude Oil,2023-02,480794.3852338147,reported
-Client1,WisdomTree WTI Crude Oil,2023-03,516416.8176606875,reported
-Client1,WisdomTree WTI Crude Oil,2023-04,508398.93061974907,reported
+Client1,WisdomTree WTI Crude Oil,2023-03,516416.81766068743,reported
+Client1,WisdomTree WTI Crude Oil,2023-04,508398.93061974895,reported
 Client1,WisdomTree WTI Crude Oil,2023-05,480185.3220701415,reported
 Client1,WisdomTree WTI Crude Oil,2023-06,457691.94187091524,reported
-Client1,WisdomTree WTI Crude Oil,2023-07,479392.6603841968,reported
-Client1,WisdomTree WTI Crude Oil,2023-08,531464.2106380843,reported
+Client1,WisdomTree WTI Crude Oil,2023-07,479392.66038419673,reported
+Client1,WisdomTree WTI Crude Oil,2023-08,531464.2106380846,reported
 Client1,WisdomTree WTI Crude Oil,2023-09,505237.20117433503,reported
-Client1,WisdomTree WTI Crude Oil,2023-10,474862.08701572544,reported
-Client1,WisdomTree WTI Crude Oil,2023-11,440449.8336475576,reported
-Client1,WisdomTree WTI Crude Oil,2023-12,384724.5782371801,reported
-Client1,WisdomTree WTI Crude Oil,2024-01,339155.9764720301,reported
-Client1,WisdomTree WTI Crude Oil,2024-02,320784.2269472452,zero_revised
-Client1,WisdomTree WTI Crude Oil,2024-03,310915.81903169805,reported
-Client1,WisdomTree WTI Crude Oil,2024-04,303494.73155141255,revised
-Client1,WisdomTree WTI Crude Oil,2024-05,258279.6931038391,reported
-Client1,WisdomTree WTI Crude Oil,2024-06,267842.8464925114,zero_revised
-Client1,WisdomTree WTI Crude Oil,2024-07,251133.8652090183,reported
-Client1,WisdomTree WTI Crude Oil,2024-08,198673.64356132143,reported
-Client1,WisdomTree WTI Crude Oil,2024-09,156305.41616899302,revised
+Client1,WisdomTree WTI Crude Oil,2023-10,474862.0870157255,reported
+Client1,WisdomTree WTI Crude Oil,2023-11,440449.83364755753,reported
+Client1,WisdomTree WTI Crude Oil,2023-12,384724.57823717996,reported
+Client1,WisdomTree WTI Crude Oil,2024-01,339155.97647203,reported
+Client1,WisdomTree WTI Crude Oil,2024-02,320784.22694724513,zero_revised
+Client1,WisdomTree WTI Crude Oil,2024-03,310915.8190316981,reported
+Client1,WisdomTree WTI Crude Oil,2024-04,303494.73155141243,revised
+Client1,WisdomTree WTI Crude Oil,2024-05,258279.69310383912,reported
+Client1,WisdomTree WTI Crude Oil,2024-06,267842.84649251145,zero_revised
+Client1,WisdomTree WTI Crude Oil,2024-07,251133.86520901832,reported
+Client1,WisdomTree WTI Crude Oil,2024-08,198673.64356132149,reported
+Client1,WisdomTree WTI Crude Oil,2024-09,156305.41616899308,revised
 Client1,WisdomTree WTI Crude Oil,2024-10,162317.68552351207,reported
 Client1,WisdomTree WTI Crude Oil,2024-11,,zero_review
 Client1,WisdomTree WTI Crude Oil,2024-12,,zero_review
-Client1,WisdomTree Global Quality Dividend Growth,2023-01,4540202.342076478,reported
+Client1,WisdomTree Global Quality Dividend Growth,2023-01,4540202.3420764785,reported
 Client1,WisdomTree Global Quality Dividend Growth,2023-02,3696414.577269108,reported
-Client1,WisdomTree Global Quality Dividend Growth,2023-03,3895765.5401321524,reported
-Client1,WisdomTree Global Quality Dividend Growth,2023-04,3579345.435030039,reported
-Client1,WisdomTree Global Quality Dividend Growth,2023-05,3403575.7571174596,revised
+Client1,WisdomTree Global Quality Dividend Growth,2023-03,3895765.540132152,reported
+Client1,WisdomTree Global Quality Dividend Growth,2023-04,3579345.4350300394,reported
+Client1,WisdomTree Global Quality Dividend Growth,2023-05,3403575.7571174605,revised
 Client1,WisdomTree Global Quality Dividend Growth,2023-06,3226204.837877959,reported
-Client1,WisdomTree Global Quality Dividend Growth,2023-07,3274344.026516365,revised
-Client1,WisdomTree Global Quality Dividend Growth,2023-08,3098845.212674588,reported
-Client1,WisdomTree Global Quality Dividend Growth,2023-09,2997838.8921116106,revised
-Client1,WisdomTree Global Quality Dividend Growth,2023-10,2630566.411883969,reported
+Client1,WisdomTree Global Quality Dividend Growth,2023-07,3274344.0265163654,revised
+Client1,WisdomTree Global Quality Dividend Growth,2023-08,3098845.2126745875,reported
+Client1,WisdomTree Global Quality Dividend Growth,2023-09,2997838.892111611,revised
+Client1,WisdomTree Global Quality Dividend Growth,2023-10,2630566.4118839684,reported
 Client1,WisdomTree Global Quality Dividend Growth,2023-11,2563973.478680655,revised
 Client1,WisdomTree Global Quality Dividend Growth,2023-12,2493119.276248424,reported
 Client1,WisdomTree Global Quality Dividend Growth,2024-01,2258228.0733264224,reported
-Client1,WisdomTree Global Quality Dividend Growth,2024-02,1954164.0880691956,reported
-Client1,WisdomTree Global Quality Dividend Growth,2024-03,2046543.8449981464,reported
-Client1,WisdomTree Global Quality Dividend Growth,2024-04,1813490.0531492028,reported
-Client1,WisdomTree Global Quality Dividend Growth,2024-05,1996272.6801265995,reported
-Client1,WisdomTree Global Quality Dividend Growth,2024-06,1664254.0782090542,reported
+Client1,WisdomTree Global Quality Dividend Growth,2024-02,1954164.0880691954,reported
+Client1,WisdomTree Global Quality Dividend Growth,2024-03,2046543.844998147,reported
+Client1,WisdomTree Global Quality Dividend Growth,2024-04,1813490.0531492026,reported
+Client1,WisdomTree Global Quality Dividend Growth,2024-05,1996272.6801266,reported
+Client1,WisdomTree Global Quality Dividend Growth,2024-06,1664254.0782090537,reported
 Client1,WisdomTree Global Quality Dividend Growth,2024-07,2296449.1082676216,reported
 Client1,WisdomTree Global Quality Dividend Growth,2024-08,2245858.765247245,reported
 Client1,WisdomTree Global Quality Dividend Growth,2024-09,2107679.198798257,reported
-Client1,WisdomTree Global Quality Dividend Growth,2024-10,2030619.3009517153,reported
-Client1,WisdomTree Global Quality Dividend Growth,2024-11,1741386.5676034442,reported
-Client1,WisdomTree Global Quality Dividend Growth,2024-12,1887354.0599948738,rolled_forward
-Client1,WisdomTree Cloud Computing UCITS ETF,2023-01,775471.6643716723,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2023-02,698626.2584166968,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2023-03,686108.1029602179,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2023-04,644466.9482091211,revised
-Client1,WisdomTree Cloud Computing UCITS ETF,2023-05,587686.4332993331,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2023-06,636509.6185197434,reported
+Client1,WisdomTree Global Quality Dividend Growth,2024-10,2030619.3009517158,reported
+Client1,WisdomTree Global Quality Dividend Growth,2024-11,1741386.5676034437,reported
+Client1,WisdomTree Global Quality Dividend Growth,2024-12,1887354.059994873,rolled_forward
+Client1,WisdomTree Cloud Computing UCITS ETF,2023-01,775471.6643716722,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2023-02,698626.2584166967,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2023-03,686108.1029602175,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2023-04,644466.9482091212,revised
+Client1,WisdomTree Cloud Computing UCITS ETF,2023-05,587686.433299333,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2023-06,636509.6185197436,reported
 Client1,WisdomTree Cloud Computing UCITS ETF,2023-07,660547.5856577654,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2023-08,542915.9590184123,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2023-08,542915.9590184122,reported
 Client1,WisdomTree Cloud Computing UCITS ETF,2023-09,507722.3232717004,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2023-10,521698.4365408917,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2023-11,490944.8324197449,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2023-10,521698.43654089165,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2023-11,490944.83241974516,reported
 Client1,WisdomTree Cloud Computing UCITS ETF,2023-12,580665.0330984971,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2024-01,578020.9527896133,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2024-02,581276.3009817344,revised
-Client1,WisdomTree Cloud Computing UCITS ETF,2024-03,516285.5395557345,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2024-04,454875.7595389424,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2024-01,578020.9527896132,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2024-02,581276.3009817345,revised
+Client1,WisdomTree Cloud Computing UCITS ETF,2024-03,516285.53955573443,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2024-04,454875.7595389425,reported
 Client1,WisdomTree Cloud Computing UCITS ETF,2024-05,421643.67985879915,reported
 Client1,WisdomTree Cloud Computing UCITS ETF,2024-06,385244.65519704344,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2024-07,383151.14125794737,revised
+Client1,WisdomTree Cloud Computing UCITS ETF,2024-07,383151.1412579472,revised
 Client1,WisdomTree Cloud Computing UCITS ETF,2024-08,330900.87508100073,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2024-09,279997.68165874254,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2024-10,313520.35158186714,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2024-11,311484.38581837167,reported
-Client1,WisdomTree Cloud Computing UCITS ETF,2024-12,328156.1096455414,rolled_forward
-Client2,WisdomTree Brent Crude Oil,2023-01,4284643.635085788,reported
-Client2,WisdomTree Brent Crude Oil,2023-02,3604124.4430667157,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2024-09,279997.6816587425,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2024-10,313520.3515818671,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2024-11,311484.38581837155,reported
+Client1,WisdomTree Cloud Computing UCITS ETF,2024-12,328156.10964554147,rolled_forward
+Client2,WisdomTree Brent Crude Oil,2023-01,4284643.635085789,reported
+Client2,WisdomTree Brent Crude Oil,2023-02,3604124.4430667153,reported
 Client2,WisdomTree Brent Crude Oil,2023-03,4603785.846273337,reported
-Client2,WisdomTree Brent Crude Oil,2023-04,4975200.334306414,reported
-Client2,WisdomTree Brent Crude Oil,2023-05,4500684.035785467,reported
-Client2,WisdomTree Brent Crude Oil,2023-06,5008125.139992957,reported
-Client2,WisdomTree Brent Crude Oil,2023-07,5300054.463552921,reported
-Client2,WisdomTree Brent Crude Oil,2023-08,6593091.567838488,revised
-Client2,WisdomTree Brent Crude Oil,2023-09,8061342.332743272,reported
+Client2,WisdomTree Brent Crude Oil,2023-04,4975200.334306412,reported
+Client2,WisdomTree Brent Crude Oil,2023-05,4500684.035785466,reported
+Client2,WisdomTree Brent Crude Oil,2023-06,5008125.139992958,reported
+Client2,WisdomTree Brent Crude Oil,2023-07,5300054.46355292,reported
+Client2,WisdomTree Brent Crude Oil,2023-08,6593091.567838487,revised
+Client2,WisdomTree Brent Crude Oil,2023-09,8061342.332743274,reported
 Client2,WisdomTree Brent Crude Oil,2023-10,8874840.391670495,reported
 Client2,WisdomTree Brent Crude Oil,2023-11,9618727.101093087,reported
-Client2,WisdomTree Brent Crude Oil,2023-12,9339309.550747333,reported
-Client2,WisdomTree Brent Crude Oil,2024-01,10944969.786019111,reported
-Client2,WisdomTree Brent Crude Oil,2024-02,11108244.548323462,reported
-Client2,WisdomTree Brent Crude Oil,2024-03,14906187.03430889,reported
-Client2,WisdomTree Brent Crude Oil,2024-04,17792562.623310152,reported
-Client2,WisdomTree Brent Crude Oil,2024-05,19000873.053537004,reported
-Client2,WisdomTree Brent Crude Oil,2024-06,23369555.010023788,reported
-Client2,WisdomTree Brent Crude Oil,2024-07,24036163.18986632,reported
-Client2,WisdomTree Brent Crude Oil,2024-08,26596195.75006164,reported
-Client2,WisdomTree Brent Crude Oil,2024-09,27606392.91212001,reported
+Client2,WisdomTree Brent Crude Oil,2023-12,9339309.550747335,reported
+Client2,WisdomTree Brent Crude Oil,2024-01,10944969.786019113,reported
+Client2,WisdomTree Brent Crude Oil,2024-02,11108244.54832346,reported
+Client2,WisdomTree Brent Crude Oil,2024-03,14906187.034308886,reported
+Client2,WisdomTree Brent Crude Oil,2024-04,17792562.62331015,reported
+Client2,WisdomTree Brent Crude Oil,2024-05,19000873.053536996,reported
+Client2,WisdomTree Brent Crude Oil,2024-06,23369555.010023795,reported
+Client2,WisdomTree Brent Crude Oil,2024-07,24036163.189866323,reported
+Client2,WisdomTree Brent Crude Oil,2024-08,26596195.750061635,reported
+Client2,WisdomTree Brent Crude Oil,2024-09,27606392.91212002,reported
 Client2,WisdomTree Brent Crude Oil,2024-10,34277015.026713066,reported
-Client2,WisdomTree Brent Crude Oil,2024-11,36679440.22377225,reported
+Client2,WisdomTree Brent Crude Oil,2024-11,36679440.22377224,reported
 Client2,WisdomTree Brent Crude Oil,2024-12,37154276.21578845,rolled_forward
-Client2,WisdomTree WTI Crude Oil,2023-01,773276.7933080338,reported
+Client2,WisdomTree WTI Crude Oil,2023-01,773276.7933080341,reported
 Client2,WisdomTree WTI Crude Oil,2023-02,671580.8122586601,reported
 Client2,WisdomTree WTI Crude Oil,2023-03,743824.8746979397,reported
-Client2,WisdomTree WTI Crude Oil,2023-04,785393.3691782833,reported
-Client2,WisdomTree WTI Crude Oil,2023-05,859094.1907011423,reported
+Client2,WisdomTree WTI Crude Oil,2023-04,785393.3691782835,reported
+Client2,WisdomTree WTI Crude Oil,2023-05,859094.1907011422,reported
 Client2,WisdomTree WTI Crude Oil,2023-06,820160.555603277,reported
-Client2,WisdomTree WTI Crude Oil,2023-07,983004.1430975824,reported
+Client2,WisdomTree WTI Crude Oil,2023-07,983004.1430975825,reported
 Client2,WisdomTree WTI Crude Oil,2023-08,1116162.8960216087,reported
-Client2,WisdomTree WTI Crude Oil,2023-09,1332664.7767610834,reported
+Client2,WisdomTree WTI Crude Oil,2023-09,1332664.776761083,reported
 Client2,WisdomTree WTI Crude Oil,2023-10,1361765.9040340385,reported
-Client2,WisdomTree WTI Crude Oil,2023-11,1271982.4960955046,revised
-Client2,WisdomTree WTI Crude Oil,2023-12,1082656.0560432237,reported
-Client2,WisdomTree WTI Crude Oil,2024-01,960642.6067464116,reported
-Client2,WisdomTree WTI Crude Oil,2024-02,1029173.50187953,reported
-Client2,WisdomTree WTI Crude Oil,2024-03,1172528.4782500707,revised
+Client2,WisdomTree WTI Crude Oil,2023-11,1271982.4960955048,revised
+Client2,WisdomTree WTI Crude Oil,2023-12,1082656.0560432232,reported
+Client2,WisdomTree WTI Crude Oil,2024-01,960642.6067464114,reported
+Client2,WisdomTree WTI Crude Oil,2024-02,1029173.5018795301,reported
+Client2,WisdomTree WTI Crude Oil,2024-03,1172528.4782500705,revised
 Client2,WisdomTree WTI Crude Oil,2024-04,1024028.3387776652,reported
 Client2,WisdomTree WTI Crude Oil,2024-05,1153270.5989913065,reported
-Client2,WisdomTree WTI Crude Oil,2024-06,1380794.9094024573,reported
-Client2,WisdomTree WTI Crude Oil,2024-07,1465723.5680302868,revised
-Client2,WisdomTree WTI Crude Oil,2024-08,1604717.5089104432,reported
-Client2,WisdomTree WTI Crude Oil,2024-09,1320492.4344582106,reported
-Client2,WisdomTree WTI Crude Oil,2024-10,1497806.1873211479,reported
-Client2,WisdomTree WTI Crude Oil,2024-11,1615588.363523995,reported
-Client2,WisdomTree WTI Crude Oil,2024-12,1691390.412137273,rolled_forward
-Client2,WisdomTree Global Quality Dividend Growth,2023-01,1535805.4037801425,reported
-Client2,WisdomTree Global Quality Dividend Growth,2023-02,1439112.2123995917,reported
-Client2,WisdomTree Global Quality Dividend Growth,2023-03,1668769.368750551,reported
-Client2,WisdomTree Global Quality Dividend Growth,2023-04,1764144.6197375804,reported
-Client2,WisdomTree Global Quality Dividend Growth,2023-05,2036585.5216123317,reported
-Client2,WisdomTree Global Quality Dividend Growth,2023-06,1988859.1980709012,reported
-Client2,WisdomTree Global Quality Dividend Growth,2023-07,2009644.1709328254,reported
-Client2,WisdomTree Global Quality Dividend Growth,2023-08,1898264.5123545444,reported
-Client2,WisdomTree Global Quality Dividend Growth,2023-09,1753636.8364231465,reported
-Client2,WisdomTree Global Quality Dividend Growth,2023-10,1711171.8519137716,reported
-Client2,WisdomTree Global Quality Dividend Growth,2023-11,1843796.8054004686,reported
+Client2,WisdomTree WTI Crude Oil,2024-06,1380794.9094024578,reported
+Client2,WisdomTree WTI Crude Oil,2024-07,1465723.5680302863,revised
+Client2,WisdomTree WTI Crude Oil,2024-08,1604717.5089104434,reported
+Client2,WisdomTree WTI Crude Oil,2024-09,1320492.4344582108,reported
+Client2,WisdomTree WTI Crude Oil,2024-10,1497806.187321148,reported
+Client2,WisdomTree WTI Crude Oil,2024-11,1615588.3635239948,reported
+Client2,WisdomTree WTI Crude Oil,2024-12,1691390.4121372732,rolled_forward
+Client2,WisdomTree Global Quality Dividend Growth,2023-01,1535805.4037801428,reported
+Client2,WisdomTree Global Quality Dividend Growth,2023-02,1439112.2123995915,reported
+Client2,WisdomTree Global Quality Dividend Growth,2023-03,1668769.3687505503,reported
+Client2,WisdomTree Global Quality Dividend Growth,2023-04,1764144.619737581,reported
+Client2,WisdomTree Global Quality Dividend Growth,2023-05,2036585.521612331,reported
+Client2,WisdomTree Global Quality Dividend Growth,2023-06,1988859.198070901,reported
+Client2,WisdomTree Global Quality Dividend Growth,2023-07,2009644.1709328257,reported
+Client2,WisdomTree Global Quality Dividend Growth,2023-08,1898264.5123545441,reported
+Client2,WisdomTree Global Quality Dividend Growth,2023-09,1753636.8364231463,reported
+Client2,WisdomTree Global Quality Dividend Growth,2023-10,1711171.8519137711,reported
+Client2,WisdomTree Global Quality Dividend Growth,2023-11,1843796.8054004689,reported
 Client2,WisdomTree Global Quality Dividend Growth,2023-12,2117878.1829072335,revised
-Client2,WisdomTree Global Quality Dividend Growth,2024-01,2149229.4011768927,reported
+Client2,WisdomTree Global Quality Dividend Growth,2024-01,2149229.401176893,reported
 Client2,WisdomTree Global Quality Dividend Growth,2024-02,2064655.6621365233,reported
-Client2,WisdomTree Global Quality Dividend Growth,2024-03,2096210.571902804,reported
+Client2,WisdomTree Global Quality Dividend Growth,2024-03,2096210.5719028045,reported
 Client2,WisdomTree Global Quality Dividend Growth,2024-04,2230834.7067863075,reported
 Client2,WisdomTree Global Quality Dividend Growth,2024-05,2439667.43549013,revised
 Client2,WisdomTree Global Quality Dividend Growth,2024-06,2321924.2564376816,reported
-Client2,WisdomTree Global Quality Dividend Growth,2024-07,3646333.539011046,reported
-Client2,WisdomTree Global Quality Dividend Growth,2024-08,3590886.1311211362,zero_revised
-Client2,WisdomTree Global Quality Dividend Growth,2024-09,3161371.6801577033,zero_revised
+Client2,WisdomTree Global Quality Dividend Growth,2024-07,3646333.5390110454,reported
+Client2,WisdomTree Global Quality Dividend Growth,2024-08,3590886.131121136,zero_revised
+Client2,WisdomTree Global Quality Dividend Growth,2024-09,3161371.680157703,zero_revised
 Client2,WisdomTree Global Quality Dividend Growth,2024-10,3418002.7931985273,reported
 Client2,WisdomTree Global Quality Dividend Growth,2024-11,2933838.349459537,reported
-Client2,WisdomTree Global Quality Dividend Growth,2024-12,3179760.2113364125,rolled_forward
-Client2,WisdomTree Cloud Computing UCITS ETF,2023-01,1061205.1431313688,reported
-Client2,WisdomTree Cloud Computing UCITS ETF,2023-02,1199164.3134871118,reported
-Client2,WisdomTree Cloud Computing UCITS ETF,2023-03,1218242.2219763515,reported
-Client2,WisdomTree Cloud Computing UCITS ETF,2023-04,1125052.8162287162,reported
+Client2,WisdomTree Global Quality Dividend Growth,2024-12,3179760.211336411,rolled_forward
+Client2,WisdomTree Cloud Computing UCITS ETF,2023-01,1061205.1431313686,reported
+Client2,WisdomTree Cloud Computing UCITS ETF,2023-02,1199164.313487112,reported
+Client2,WisdomTree Cloud Computing UCITS ETF,2023-03,1218242.2219763512,reported
+Client2,WisdomTree Cloud Computing UCITS ETF,2023-04,1125052.816228716,reported
 Client2,WisdomTree Cloud Computing UCITS ETF,2023-05,1255678.177094564,reported
-Client2,WisdomTree Cloud Computing UCITS ETF,2023-06,1469899.0312677524,reported
+Client2,WisdomTree Cloud Computing UCITS ETF,2023-06,1469899.0312677526,reported
 Client2,WisdomTree Cloud Computing UCITS ETF,2023-07,1520157.0545713822,reported
-Client2,WisdomTree Cloud Computing UCITS ETF,2023-08,1555698.4645633255,revised
+Client2,WisdomTree Cloud Computing UCITS ETF,2023-08,1555698.464563325,revised
 Client2,WisdomTree Cloud Computing UCITS ETF,2023-09,1318702.4713219593,reported
-Client2,WisdomTree Cloud Computing UCITS ETF,2023-10,1520000.9662688202,reported
+Client2,WisdomTree Cloud Computing UCITS ETF,2023-10,1520000.96626882,reported
 Client2,WisdomTree Cloud Computing UCITS ETF,2023-11,1621764.829041351,reported
-Client2,WisdomTree Cloud Computing UCITS ETF,2023-12,2486635.849252839,revised
+Client2,WisdomTree Cloud Computing UCITS ETF,2023-12,2486635.8492528386,revised
 Client2,WisdomTree Cloud Computing UCITS ETF,2024-01,2659564.3308945075,reported
 Client2,WisdomTree Cloud Computing UCITS ETF,2024-02,2676300.5899290047,zero_revised
 Client2,WisdomTree Cloud Computing UCITS ETF,2024-03,2675102.611279385,zero_revised
-Client2,WisdomTree Cloud Computing UCITS ETF,2024-04,2190258.4879583903,reported
+Client2,WisdomTree Cloud Computing UCITS ETF,2024-04,2190258.4879583907,reported
 Client2,WisdomTree Cloud Computing UCITS ETF,2024-05,2116696.6631543823,reported
 Client2,WisdomTree Cloud Computing UCITS ETF,2024-06,2661519.0356585677,revised
-Client2,WisdomTree Cloud Computing UCITS ETF,2024-07,2596355.2045675945,reported
+Client2,WisdomTree Cloud Computing UCITS ETF,2024-07,2596355.2045675935,reported
 Client2,WisdomTree Cloud Computing UCITS ETF,2024-08,2493248.3335799053,reported
-Client2,WisdomTree Cloud Computing UCITS ETF,2024-09,2492707.9275760488,reported
-Client2,WisdomTree Cloud Computing UCITS ETF,2024-10,3019646.030620187,reported
-Client2,WisdomTree Cloud Computing UCITS ETF,2024-11,4008798.5998648596,reported
+Client2,WisdomTree Cloud Computing UCITS ETF,2024-09,2492707.927576049,reported
+Client2,WisdomTree Cloud Computing UCITS ETF,2024-10,3019646.030620188,reported
+Client2,WisdomTree Cloud Computing UCITS ETF,2024-11,4008798.599864859,reported
 Client2,WisdomTree Cloud Computing UCITS ETF,2024-12,4223363.394052209,rolled_forward
-Client3,WisdomTree Brent Crude Oil,2023-01,230051.59509998714,reported
-Client3,WisdomTree Brent Crude Oil,2023-02,183888.24843039195,reported
-Client3,WisdomTree Brent Crude Oil,2023-03,173491.83576445628,reported
-Client3,WisdomTree Brent Crude Oil,2023-04,168998.78214702837,reported
+Client3,WisdomTree Brent Crude Oil,2023-01,230051.59509998708,reported
+Client3,WisdomTree Brent Crude Oil,2023-02,183888.24843039204,reported
+Client3,WisdomTree Brent Crude Oil,2023-03,173491.83576445622,reported
+Client3,WisdomTree Brent Crude Oil,2023-04,168998.78214702834,reported
 Client3,WisdomTree Brent Crude Oil,2023-05,146540.44443549585,reported
 Client3,WisdomTree Brent Crude Oil,2023-06,140719.8506094411,reported
-Client3,WisdomTree Brent Crude Oil,2023-07,145647.99445329164,reported
+Client3,WisdomTree Brent Crude Oil,2023-07,145647.9944532916,reported
 Client3,WisdomTree Brent Crude Oil,2023-08,141113.00306532867,reported
-Client3,WisdomTree Brent Crude Oil,2023-09,149832.40331123202,revised
-Client3,WisdomTree Brent Crude Oil,2023-10,132145.10980137083,reported
-Client3,WisdomTree Brent Crude Oil,2023-11,117136.83881198736,reported
-Client3,WisdomTree Brent Crude Oil,2023-12,104241.10703858877,reported
-Client3,WisdomTree Brent Crude Oil,2024-01,104272.2427943262,zero_revised
-Client3,WisdomTree Brent Crude Oil,2024-02,93628.36234325572,revised
+Client3,WisdomTree Brent Crude Oil,2023-09,149832.40331123205,revised
+Client3,WisdomTree Brent Crude Oil,2023-10,132145.10980137085,reported
+Client3,WisdomTree Brent Crude Oil,2023-11,117136.83881198734,reported
+Client3,WisdomTree Brent Crude Oil,2023-12,104241.10703858879,reported
+Client3,WisdomTree Brent Crude Oil,2024-01,104272.24279432623,zero_revised
+Client3,WisdomTree Brent Crude Oil,2024-02,93628.36234325577,revised
 Client3,WisdomTree Brent Crude Oil,2024-03,101313.90701173771,reported
-Client3,WisdomTree Brent Crude Oil,2024-04,89768.08165631148,reported
+Client3,WisdomTree Brent Crude Oil,2024-04,89768.08165631145,reported
 Client3,WisdomTree Brent Crude Oil,2024-05,78436.2164648361,reported
-Client3,WisdomTree Brent Crude Oil,2024-06,79600.6430227331,reported
-Client3,WisdomTree Brent Crude Oil,2024-07,74748.34964938133,reported
-Client3,WisdomTree Brent Crude Oil,2024-08,68798.39250930739,reported
-Client3,WisdomTree Brent Crude Oil,2024-09,55903.4228466921,reported
-Client3,WisdomTree Brent Crude Oil,2024-10,57385.99458182837,reported
-Client3,WisdomTree Brent Crude Oil,2024-11,47618.55641198391,reported
+Client3,WisdomTree Brent Crude Oil,2024-06,79600.64302273309,reported
+Client3,WisdomTree Brent Crude Oil,2024-07,74748.34964938136,reported
+Client3,WisdomTree Brent Crude Oil,2024-08,68798.39250930738,reported
+Client3,WisdomTree Brent Crude Oil,2024-09,55903.422846692105,reported
+Client3,WisdomTree Brent Crude Oil,2024-10,57385.994581828374,reported
+Client3,WisdomTree Brent Crude Oil,2024-11,47618.55641198392,reported
 Client3,WisdomTree Brent Crude Oil,2024-12,48235.005418138855,rolled_forward
-Client3,WisdomTree WTI Crude Oil,2023-01,132267.87005004814,reported
-Client3,WisdomTree WTI Crude Oil,2023-02,104924.59460653385,reported
+Client3,WisdomTree WTI Crude Oil,2023-01,132267.87005004816,reported
+Client3,WisdomTree WTI Crude Oil,2023-02,104924.59460653386,reported
 Client3,WisdomTree WTI Crude Oil,2023-03,108930.15835935342,reported
 Client3,WisdomTree WTI Crude Oil,2023-04,92202.52449586646,revised
-Client3,WisdomTree WTI Crude Oil,2023-05,77049.66195770704,reported
-Client3,WisdomTree WTI Crude Oil,2023-06,64316.16328584732,reported
-Client3,WisdomTree WTI Crude Oil,2023-07,63187.09973045018,reported
-Client3,WisdomTree WTI Crude Oil,2023-08,66013.95648831068,reported
-Client3,WisdomTree WTI Crude Oil,2023-09,66811.30021329335,reported
-Client3,WisdomTree WTI Crude Oil,2023-10,65307.61726119044,reported
-Client3,WisdomTree WTI Crude Oil,2023-11,59099.667996440025,reported
-Client3,WisdomTree WTI Crude Oil,2023-12,56488.9819025322,reported
-Client3,WisdomTree WTI Crude Oil,2024-01,45677.9313424335,reported
+Client3,WisdomTree WTI Crude Oil,2023-05,77049.66195770707,reported
+Client3,WisdomTree WTI Crude Oil,2023-06,64316.163285847324,reported
+Client3,WisdomTree WTI Crude Oil,2023-07,63187.099730450165,reported
+Client3,WisdomTree WTI Crude Oil,2023-08,66013.95648831067,reported
+Client3,WisdomTree WTI Crude Oil,2023-09,66811.30021329336,reported
+Client3,WisdomTree WTI Crude Oil,2023-10,65307.617261190426,reported
+Client3,WisdomTree WTI Crude Oil,2023-11,59099.66799644002,reported
+Client3,WisdomTree WTI Crude Oil,2023-12,56488.98190253219,reported
+Client3,WisdomTree WTI Crude Oil,2024-01,45677.931342433505,reported
 Client3,WisdomTree WTI Crude Oil,2024-02,41110.485692767594,reported
 Client3,WisdomTree WTI Crude Oil,2024-03,40770.24232424092,reported
 Client3,WisdomTree WTI Crude Oil,2024-04,39013.333392250395,reported
-Client3,WisdomTree WTI Crude Oil,2024-05,31992.68682336395,reported
-Client3,WisdomTree WTI Crude Oil,2024-06,29175.38987848114,reported
-Client3,WisdomTree WTI Crude Oil,2024-07,29894.353132776134,reported
-Client3,WisdomTree WTI Crude Oil,2024-08,25307.088482769344,reported
+Client3,WisdomTree WTI Crude Oil,2024-05,31992.686823363947,reported
+Client3,WisdomTree WTI Crude Oil,2024-06,29175.389878481128,reported
+Client3,WisdomTree WTI Crude Oil,2024-07,29894.353132776137,reported
+Client3,WisdomTree WTI Crude Oil,2024-08,25307.088482769348,reported
 Client3,WisdomTree WTI Crude Oil,2024-09,21315.380162856694,reported
 Client3,WisdomTree WTI Crude Oil,2024-10,19007.018868763647,reported
 Client3,WisdomTree WTI Crude Oil,2024-11,16810.27995924467,reported
-Client3,WisdomTree WTI Crude Oil,2024-12,17599.004171081662,rolled_forward
+Client3,WisdomTree WTI Crude Oil,2024-12,17599.004171081666,rolled_forward
 Client3,WisdomTree Global Quality Dividend Growth,2023-01,267038.3176540425,reported
-Client3,WisdomTree Global Quality Dividend Growth,2023-02,238495.03853528228,reported
+Client3,WisdomTree Global Quality Dividend Growth,2023-02,238495.03853528225,reported
 Client3,WisdomTree Global Quality Dividend Growth,2023-03,237817.47654035658,reported
-Client3,WisdomTree Global Quality Dividend Growth,2023-04,222258.6754010245,reported
+Client3,WisdomTree Global Quality Dividend Growth,2023-04,222258.67540102446,reported
 Client3,WisdomTree Global Quality Dividend Growth,2023-05,194051.25966270152,reported
-Client3,WisdomTree Global Quality Dividend Growth,2023-06,189835.31571760293,revised
-Client3,WisdomTree Global Quality Dividend Growth,2023-07,158206.89905338606,revised
-Client3,WisdomTree Global Quality Dividend Growth,2023-08,152841.80229065235,reported
-Client3,WisdomTree Global Quality Dividend Growth,2023-09,145313.87279976034,revised
-Client3,WisdomTree Global Quality Dividend Growth,2023-10,141403.5283298693,reported
+Client3,WisdomTree Global Quality Dividend Growth,2023-06,189835.31571760296,revised
+Client3,WisdomTree Global Quality Dividend Growth,2023-07,158206.89905338612,revised
+Client3,WisdomTree Global Quality Dividend Growth,2023-08,152841.80229065233,reported
+Client3,WisdomTree Global Quality Dividend Growth,2023-09,145313.87279976037,revised
+Client3,WisdomTree Global Quality Dividend Growth,2023-10,141403.52832986927,reported
 Client3,WisdomTree Global Quality Dividend Growth,2023-11,128989.57225618267,reported
 Client3,WisdomTree Global Quality Dividend Growth,2023-12,141995.95439152452,reported
-Client3,WisdomTree Global Quality Dividend Growth,2024-01,127969.81855939484,reported
-Client3,WisdomTree Global Quality Dividend Growth,2024-02,113066.76372040213,reported
-Client3,WisdomTree Global Quality Dividend Growth,2024-03,114951.05746562703,reported
-Client3,WisdomTree Global Quality Dividend Growth,2024-04,103971.12825226382,revised
+Client3,WisdomTree Global Quality Dividend Growth,2024-01,127969.81855939486,reported
+Client3,WisdomTree Global Quality Dividend Growth,2024-02,113066.76372040214,reported
+Client3,WisdomTree Global Quality Dividend Growth,2024-03,114951.05746562705,reported
+Client3,WisdomTree Global Quality Dividend Growth,2024-04,103971.12825226384,revised
 Client3,WisdomTree Global Quality Dividend Growth,2024-05,89995.4785172927,reported
-Client3,WisdomTree Global Quality Dividend Growth,2024-06,84047.3572748987,reported
+Client3,WisdomTree Global Quality Dividend Growth,2024-06,84047.35727489872,reported
 Client3,WisdomTree Global Quality Dividend Growth,2024-07,105768.14161649099,reported
 Client3,WisdomTree Global Quality Dividend Growth,2024-08,102130.16485220466,reported
 Client3,WisdomTree Global Quality Dividend Growth,2024-09,89818.28531815531,reported
-Client3,WisdomTree Global Quality Dividend Growth,2024-10,94961.0753112491,reported
-Client3,WisdomTree Global Quality Dividend Growth,2024-11,96683.26343467891,reported
+Client3,WisdomTree Global Quality Dividend Growth,2024-10,94961.07531124912,reported
+Client3,WisdomTree Global Quality Dividend Growth,2024-11,96683.2634346789,reported
 Client3,WisdomTree Global Quality Dividend Growth,2024-12,104787.50277034938,rolled_forward
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-01,210971.18034429874,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-01,210971.18034429871,reported
 Client3,WisdomTree Cloud Computing UCITS ETF,2023-02,181817.17310293845,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-03,169647.3531335124,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-04,159777.07042797483,revised
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-05,142254.34640585096,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-06,151002.03476501716,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-07,149847.32837835478,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-08,123109.75506247769,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-09,102437.90686813065,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-10,113713.8446440287,revised
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-11,94568.29858633714,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2023-12,113413.01876180677,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2024-01,111921.65656403365,zero_revised
-Client3,WisdomTree Cloud Computing UCITS ETF,2024-02,93158.3547643348,zero_revised
-Client3,WisdomTree Cloud Computing UCITS ETF,2024-03,94511.16370635833,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-03,169647.35313351246,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-04,159777.07042797486,revised
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-05,142254.3464058509,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-06,151002.03476501713,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-07,149847.32837835472,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-08,123109.75506247766,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-09,102437.90686813064,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-10,113713.84464402865,revised
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-11,94568.29858633711,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2023-12,113413.01876180679,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2024-01,111921.65656403368,zero_revised
+Client3,WisdomTree Cloud Computing UCITS ETF,2024-02,93158.35476433483,zero_revised
+Client3,WisdomTree Cloud Computing UCITS ETF,2024-03,94511.16370635832,reported
 Client3,WisdomTree Cloud Computing UCITS ETF,2024-04,76250.4237784161,zero_revised
-Client3,WisdomTree Cloud Computing UCITS ETF,2024-05,68955.74630849433,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2024-06,62161.693779671485,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2024-07,55669.742875653035,revised
+Client3,WisdomTree Cloud Computing UCITS ETF,2024-05,68955.74630849432,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2024-06,62161.6937796715,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2024-07,55669.74287565303,revised
 Client3,WisdomTree Cloud Computing UCITS ETF,2024-08,49040.02909305241,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2024-09,46955.982560532735,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2024-10,52506.13135061911,reported
-Client3,WisdomTree Cloud Computing UCITS ETF,2024-11,52479.455104235916,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2024-09,46955.98256053274,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2024-10,52506.131350619115,reported
+Client3,WisdomTree Cloud Computing UCITS ETF,2024-11,52479.4551042359,reported
 Client3,WisdomTree Cloud Computing UCITS ETF,2024-12,55288.3374172272,rolled_forward
-Client4,WisdomTree Brent Crude Oil,2023-01,35015038.134201996,reported
+Client4,WisdomTree Brent Crude Oil,2023-01,35015038.13420199,reported
 Client4,WisdomTree Brent Crude Oil,2023-02,36766012.187449664,reported
-Client4,WisdomTree Brent Crude Oil,2023-03,47046311.238949545,reported
-Client4,WisdomTree Brent Crude Oil,2023-04,54452060.831808396,reported
+Client4,WisdomTree Brent Crude Oil,2023-03,47046311.23894953,reported
+Client4,WisdomTree Brent Crude Oil,2023-04,54452060.8318084,reported
 Client4,WisdomTree Brent Crude Oil,2023-05,59015027.70527294,reported
 Client4,WisdomTree Brent Crude Oil,2023-06,62075136.35888673,reported
 Client4,WisdomTree Brent Crude Oil,2023-07,67647222.44125137,reported
-Client4,WisdomTree Brent Crude Oil,2023-08,65876132.13192121,reported
-Client4,WisdomTree Brent Crude Oil,2023-09,74382580.02120553,reported
-Client4,WisdomTree Brent Crude Oil,2023-10,82516254.37909617,reported
+Client4,WisdomTree Brent Crude Oil,2023-08,65876132.1319212,reported
+Client4,WisdomTree Brent Crude Oil,2023-09,74382580.02120551,reported
+Client4,WisdomTree Brent Crude Oil,2023-10,82516254.37909615,reported
 Client4,WisdomTree Brent Crude Oil,2023-11,72272370.01546529,reported
 Client4,WisdomTree Brent Crude Oil,2023-12,82594484.49749665,revised
-Client4,WisdomTree Brent Crude Oil,2024-01,75910108.06305812,reported
-Client4,WisdomTree Brent Crude Oil,2024-02,71720841.16285504,reported
-Client4,WisdomTree Brent Crude Oil,2024-03,94695304.74933597,reported
-Client4,WisdomTree Brent Crude Oil,2024-04,91306410.5025232,reported
-Client4,WisdomTree Brent Crude Oil,2024-05,74946241.77596389,reported
-Client4,WisdomTree Brent Crude Oil,2024-06,88115272.73752753,revised
-Client4,WisdomTree Brent Crude Oil,2024-07,93937580.0008776,reported
-Client4,WisdomTree Brent Crude Oil,2024-08,98400296.76067245,revised
-Client4,WisdomTree Brent Crude Oil,2024-09,93488616.59729813,reported
+Client4,WisdomTree Brent Crude Oil,2024-01,75910108.0630581,reported
+Client4,WisdomTree Brent Crude Oil,2024-02,71720841.16285506,reported
+Client4,WisdomTree Brent Crude Oil,2024-03,94695304.74933596,reported
+Client4,WisdomTree Brent Crude Oil,2024-04,91306410.50252318,reported
+Client4,WisdomTree Brent Crude Oil,2024-05,74946241.7759639,reported
+Client4,WisdomTree Brent Crude Oil,2024-06,88115272.73752749,revised
+Client4,WisdomTree Brent Crude Oil,2024-07,93937580.00087757,reported
+Client4,WisdomTree Brent Crude Oil,2024-08,98400296.76067244,revised
+Client4,WisdomTree Brent Crude Oil,2024-09,93488616.59729812,reported
 Client4,WisdomTree Brent Crude Oil,2024-10,105712254.90864274,reported
 Client4,WisdomTree Brent Crude Oil,2024-11,93000008.33370915,reported
-Client4,WisdomTree Brent Crude Oil,2024-12,94203945.76964721,rolled_forward
-Client4,WisdomTree WTI Crude Oil,2023-01,2683183.946025412,reported
-Client4,WisdomTree WTI Crude Oil,2023-02,2810361.091547351,reported
+Client4,WisdomTree Brent Crude Oil,2024-12,94203945.76964723,rolled_forward
+Client4,WisdomTree WTI Crude Oil,2023-01,2683183.946025411,reported
+Client4,WisdomTree WTI Crude Oil,2023-02,2810361.0915473504,reported
 Client4,WisdomTree WTI Crude Oil,2023-03,2809176.5455539483,reported
-Client4,WisdomTree WTI Crude Oil,2023-04,3314817.128427091,reported
+Client4,WisdomTree WTI Crude Oil,2023-04,3314817.12842709,reported
 Client4,WisdomTree WTI Crude Oil,2023-05,3396127.2332003927,reported
-Client4,WisdomTree WTI Crude Oil,2023-06,4259926.789659199,reported
+Client4,WisdomTree WTI Crude Oil,2023-06,4259926.7896592,reported
 Client4,WisdomTree WTI Crude Oil,2023-07,4038677.7651371057,reported
-Client4,WisdomTree WTI Crude Oil,2023-08,4784212.226794892,reported
+Client4,WisdomTree WTI Crude Oil,2023-08,4784212.226794893,reported
 Client4,WisdomTree WTI Crude Oil,2023-09,4744746.015137803,reported
 Client4,WisdomTree WTI Crude Oil,2023-10,4266908.778144566,reported
-Client4,WisdomTree WTI Crude Oil,2023-11,4260131.583320314,revised
-Client4,WisdomTree WTI Crude Oil,2023-12,4041215.3743322734,reported
+Client4,WisdomTree WTI Crude Oil,2023-11,4260131.583320313,revised
+Client4,WisdomTree WTI Crude Oil,2023-12,4041215.374332272,reported
 Client4,WisdomTree WTI Crude Oil,2024-01,4202627.633378054,revised
-Client4,WisdomTree WTI Crude Oil,2024-02,4004576.28486003,reported
+Client4,WisdomTree WTI Crude Oil,2024-02,4004576.2848600284,reported
 Client4,WisdomTree WTI Crude Oil,2024-03,4448906.800562556,reported
-Client4,WisdomTree WTI Crude Oil,2024-04,5190100.512486312,reported
-Client4,WisdomTree WTI Crude Oil,2024-05,5097641.65431054,reported
-Client4,WisdomTree WTI Crude Oil,2024-06,5717356.122753344,zero_revised
-Client4,WisdomTree WTI Crude Oil,2024-07,6412490.716045788,reported
-Client4,WisdomTree WTI Crude Oil,2024-08,6770377.582179484,reported
-Client4,WisdomTree WTI Crude Oil,2024-09,6174240.251756577,zero_revised
-Client4,WisdomTree WTI Crude Oil,2024-10,7145382.778907206,reported
+Client4,WisdomTree WTI Crude Oil,2024-04,5190100.51248631,reported
+Client4,WisdomTree WTI Crude Oil,2024-05,5097641.654310541,reported
+Client4,WisdomTree WTI Crude Oil,2024-06,5717356.122753342,zero_revised
+Client4,WisdomTree WTI Crude Oil,2024-07,6412490.7160457885,reported
+Client4,WisdomTree WTI Crude Oil,2024-08,6770377.582179485,reported
+Client4,WisdomTree WTI Crude Oil,2024-09,6174240.251756578,zero_revised
+Client4,WisdomTree WTI Crude Oil,2024-10,7145382.778907204,reported
 Client4,WisdomTree WTI Crude Oil,2024-11,8442928.406213174,reported
 Client4,WisdomTree WTI Crude Oil,2024-12,8839063.513357807,rolled_forward
-Client4,WisdomTree Global Quality Dividend Growth,2023-01,13409294.826749383,reported
+Client4,WisdomTree Global Quality Dividend Growth,2023-01,13409294.826749384,reported
 Client4,WisdomTree Global Quality Dividend Growth,2023-02,13556467.396209622,reported
-Client4,WisdomTree Global Quality Dividend Growth,2023-03,16149854.284273798,reported
+Client4,WisdomTree Global Quality Dividend Growth,2023-03,16149854.284273803,reported
 Client4,WisdomTree Global Quality Dividend Growth,2023-04,17939185.299454458,reported
-Client4,WisdomTree Global Quality Dividend Growth,2023-05,20617101.065564223,reported
+Client4,WisdomTree Global Quality Dividend Growth,2023-05,20617101.065564215,reported
 Client4,WisdomTree Global Quality Dividend Growth,2023-06,21445511.057139274,reported
 Client4,WisdomTree Global Quality Dividend Growth,2023-07,20849391.76330294,reported
 Client4,WisdomTree Global Quality Dividend Growth,2023-08,19676215.11208771,reported
-Client4,WisdomTree Global Quality Dividend Growth,2023-09,23955080.378803268,revised
+Client4,WisdomTree Global Quality Dividend Growth,2023-09,23955080.37880327,revised
 Client4,WisdomTree Global Quality Dividend Growth,2023-10,21316306.58191921,reported
-Client4,WisdomTree Global Quality Dividend Growth,2023-11,24312583.246839236,reported
+Client4,WisdomTree Global Quality Dividend Growth,2023-11,24312583.24683924,reported
 Client4,WisdomTree Global Quality Dividend Growth,2023-12,30268640.940444715,revised
-Client4,WisdomTree Global Quality Dividend Growth,2024-01,30763590.234101776,revised
+Client4,WisdomTree Global Quality Dividend Growth,2024-01,30763590.23410179,revised
 Client4,WisdomTree Global Quality Dividend Growth,2024-02,24997363.185184788,zero_revised
-Client4,WisdomTree Global Quality Dividend Growth,2024-03,25529375.311555013,revised
-Client4,WisdomTree Global Quality Dividend Growth,2024-04,29250249.845996473,reported
+Client4,WisdomTree Global Quality Dividend Growth,2024-03,25529375.31155501,revised
+Client4,WisdomTree Global Quality Dividend Growth,2024-04,29250249.845996466,reported
 Client4,WisdomTree Global Quality Dividend Growth,2024-05,37236172.98039838,reported
-Client4,WisdomTree Global Quality Dividend Growth,2024-06,39330894.894088306,reported
-Client4,WisdomTree Global Quality Dividend Growth,2024-07,57780786.423007436,reported
-Client4,WisdomTree Global Quality Dividend Growth,2024-08,71564719.51843657,revised
-Client4,WisdomTree Global Quality Dividend Growth,2024-09,68134636.98149937,reported
-Client4,WisdomTree Global Quality Dividend Growth,2024-10,78153181.36796989,reported
+Client4,WisdomTree Global Quality Dividend Growth,2024-06,39330894.8940883,reported
+Client4,WisdomTree Global Quality Dividend Growth,2024-07,57780786.42300743,reported
+Client4,WisdomTree Global Quality Dividend Growth,2024-08,71564719.51843658,revised
+Client4,WisdomTree Global Quality Dividend Growth,2024-09,68134636.98149936,reported
+Client4,WisdomTree Global Quality Dividend Growth,2024-10,78153181.36796987,reported
 Client4,WisdomTree Global Quality Dividend Growth,2024-11,66229326.2603945,reported
 Client4,WisdomTree Global Quality Dividend Growth,2024-12,71780838.40413873,rolled_forward
-Client4,WisdomTree Cloud Computing UCITS ETF,2023-01,10740708.875642184,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2023-02,12415335.615953553,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2023-01,10740708.875642182,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2023-02,12415335.615953557,reported
 Client4,WisdomTree Cloud Computing UCITS ETF,2023-03,12761432.174178593,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2023-04,11668819.049898589,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2023-05,14016910.48474586,revised
-Client4,WisdomTree Cloud Computing UCITS ETF,2023-06,12731170.827304354,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2023-07,12137732.467791349,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2023-04,11668819.049898593,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2023-05,14016910.484745862,revised
+Client4,WisdomTree Cloud Computing UCITS ETF,2023-06,12731170.827304356,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2023-07,12137732.467791343,reported
 Client4,WisdomTree Cloud Computing UCITS ETF,2023-08,12166116.143647289,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2023-09,12183602.25284278,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2023-10,14874028.009545473,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2023-11,13914048.210955774,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2023-12,16488353.364087885,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2024-01,15192666.636607958,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2023-09,12183602.252842776,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2023-10,14874028.009545468,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2023-11,13914048.210955776,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2023-12,16488353.364087887,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2024-01,15192666.636607956,reported
 Client4,WisdomTree Cloud Computing UCITS ETF,2024-02,17239386.996788867,zero_revised
-Client4,WisdomTree Cloud Computing UCITS ETF,2024-03,21227419.504762735,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2024-04,21794817.08013487,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2024-05,24942827.502167784,revised
-Client4,WisdomTree Cloud Computing UCITS ETF,2024-06,25556247.953898706,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2024-07,26863009.991330214,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2024-08,26258289.447602812,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2024-03,21227419.504762746,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2024-04,21794817.08013488,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2024-05,24942827.50216779,revised
+Client4,WisdomTree Cloud Computing UCITS ETF,2024-06,25556247.9538987,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2024-07,26863009.99133021,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2024-08,26258289.447602805,reported
 Client4,WisdomTree Cloud Computing UCITS ETF,2024-09,27720383.900404006,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2024-10,32233557.081637308,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2024-10,32233557.0816373,reported
 Client4,WisdomTree Cloud Computing UCITS ETF,2024-11,36757519.21947472,reported
-Client4,WisdomTree Cloud Computing UCITS ETF,2024-12,38724909.03706996,rolled_forward
-Client5,WisdomTree Brent Crude Oil,2023-01,3413516.846296615,reported
-Client5,WisdomTree Brent Crude Oil,2023-02,2981285.2159622647,reported
-Client5,WisdomTree Brent Crude Oil,2023-03,2843039.6985362843,reported
-Client5,WisdomTree Brent Crude Oil,2023-04,2674433.105853298,reported
-Client5,WisdomTree Brent Crude Oil,2023-05,2203896.1230038195,reported
+Client4,WisdomTree Cloud Computing UCITS ETF,2024-12,38724909.037069954,rolled_forward
+Client5,WisdomTree Brent Crude Oil,2023-01,3413516.8462966145,reported
+Client5,WisdomTree Brent Crude Oil,2023-02,2981285.2159622638,reported
+Client5,WisdomTree Brent Crude Oil,2023-03,2843039.6985362847,reported
+Client5,WisdomTree Brent Crude Oil,2023-04,2674433.1058532987,reported
+Client5,WisdomTree Brent Crude Oil,2023-05,2203896.123003819,reported
 Client5,WisdomTree Brent Crude Oil,2023-06,2019475.5795052338,reported
-Client5,WisdomTree Brent Crude Oil,2023-07,2092007.262085418,reported
-Client5,WisdomTree Brent Crude Oil,2023-08,2151394.6529632416,reported
+Client5,WisdomTree Brent Crude Oil,2023-07,2092007.2620854178,reported
+Client5,WisdomTree Brent Crude Oil,2023-08,2151394.652963242,reported
 Client5,WisdomTree Brent Crude Oil,2023-09,2009639.9465232315,reported
-Client5,WisdomTree Brent Crude Oil,2023-10,1756434.061610239,reported
+Client5,WisdomTree Brent Crude Oil,2023-10,1756434.0616102389,reported
 Client5,WisdomTree Brent Crude Oil,2023-11,1568704.0705353525,revised
 Client5,WisdomTree Brent Crude Oil,2023-12,1457379.5934821796,revised
 Client5,WisdomTree Brent Crude Oil,2024-01,1208664.7462719735,revised
-Client5,WisdomTree Brent Crude Oil,2024-02,1043492.480950659,reported
-Client5,WisdomTree Brent Crude Oil,2024-03,1245443.41557132,reported
-Client5,WisdomTree Brent Crude Oil,2024-04,1085688.5007066734,reported
+Client5,WisdomTree Brent Crude Oil,2024-02,1043492.4809506588,reported
+Client5,WisdomTree Brent Crude Oil,2024-03,1245443.4155713199,reported
+Client5,WisdomTree Brent Crude Oil,2024-04,1085688.5007066731,reported
 Client5,WisdomTree Brent Crude Oil,2024-05,934340.0469752346,reported
-Client5,WisdomTree Brent Crude Oil,2024-06,878630.2514816319,zero_revised
+Client5,WisdomTree Brent Crude Oil,2024-06,878630.2514816318,zero_revised
 Client5,WisdomTree Brent Crude Oil,2024-07,821743.4857755217,reported
-Client5,WisdomTree Brent Crude Oil,2024-08,700294.6186478962,reported
+Client5,WisdomTree Brent Crude Oil,2024-08,700294.6186478959,reported
 Client5,WisdomTree Brent Crude Oil,2024-09,664682.7717683398,reported
-Client5,WisdomTree Brent Crude Oil,2024-10,622061.2078620046,reported
-Client5,WisdomTree Brent Crude Oil,2024-11,521871.54220615054,reported
+Client5,WisdomTree Brent Crude Oil,2024-10,622061.2078620045,reported
+Client5,WisdomTree Brent Crude Oil,2024-11,521871.5422061505,reported
 Client5,WisdomTree Brent Crude Oil,2024-12,528627.4629600304,rolled_forward
-Client5,WisdomTree WTI Crude Oil,2023-01,400743.36536064575,reported
+Client5,WisdomTree WTI Crude Oil,2023-01,400743.36536064564,reported
 Client5,WisdomTree WTI Crude Oil,2023-02,316055.20450550225,reported
-Client5,WisdomTree WTI Crude Oil,2023-03,300105.5137282603,reported
-Client5,WisdomTree WTI Crude Oil,2023-04,258993.9370969712,reported
-Client5,WisdomTree WTI Crude Oil,2023-05,234664.3367576147,reported
-Client5,WisdomTree WTI Crude Oil,2023-06,193499.18770607066,reported
+Client5,WisdomTree WTI Crude Oil,2023-03,300105.51372826024,reported
+Client5,WisdomTree WTI Crude Oil,2023-04,258993.93709697117,reported
+Client5,WisdomTree WTI Crude Oil,2023-05,234664.33675761468,reported
+Client5,WisdomTree WTI Crude Oil,2023-06,193499.18770607057,reported
 Client5,WisdomTree WTI Crude Oil,2023-07,184630.78957030672,reported
 Client5,WisdomTree WTI Crude Oil,2023-08,201415.4726739774,reported
-Client5,WisdomTree WTI Crude Oil,2023-09,190723.12947776925,reported
-Client5,WisdomTree WTI Crude Oil,2023-10,163039.59855620284,revised
-Client5,WisdomTree WTI Crude Oil,2023-11,133580.00221364485,reported
-Client5,WisdomTree WTI Crude Oil,2023-12,125451.46229338352,reported
-Client5,WisdomTree WTI Crude Oil,2024-01,108374.4361241467,reported
+Client5,WisdomTree WTI Crude Oil,2023-09,190723.12947776928,reported
+Client5,WisdomTree WTI Crude Oil,2023-10,163039.5985562029,revised
+Client5,WisdomTree WTI Crude Oil,2023-11,133580.00221364488,reported
+Client5,WisdomTree WTI Crude Oil,2023-12,125451.46229338353,reported
+Client5,WisdomTree WTI Crude Oil,2024-01,108374.43612414671,reported
 Client5,WisdomTree WTI Crude Oil,2024-02,102760.02317109457,reported
-Client5,WisdomTree WTI Crude Oil,2024-03,99300.55408999979,reported
-Client5,WisdomTree WTI Crude Oil,2024-04,96402.70913328562,reported
+Client5,WisdomTree WTI Crude Oil,2024-03,99300.55408999977,reported
+Client5,WisdomTree WTI Crude Oil,2024-04,96402.70913328567,reported
 Client5,WisdomTree WTI Crude Oil,2024-05,82697.83178279416,reported
-Client5,WisdomTree WTI Crude Oil,2024-06,80989.65879474046,reported
-Client5,WisdomTree WTI Crude Oil,2024-07,81298.8552944962,reported
+Client5,WisdomTree WTI Crude Oil,2024-06,80989.65879474045,reported
+Client5,WisdomTree WTI Crude Oil,2024-07,81298.85529449621,reported
 Client5,WisdomTree WTI Crude Oil,2024-08,77612.57010075741,revised
-Client5,WisdomTree WTI Crude Oil,2024-09,57883.44272838403,reported
-Client5,WisdomTree WTI Crude Oil,2024-10,53951.72557981319,reported
-Client5,WisdomTree WTI Crude Oil,2024-11,48403.0063523452,reported
+Client5,WisdomTree WTI Crude Oil,2024-09,57883.44272838401,reported
+Client5,WisdomTree WTI Crude Oil,2024-10,53951.725579813196,reported
+Client5,WisdomTree WTI Crude Oil,2024-11,48403.006352345205,reported
 Client5,WisdomTree WTI Crude Oil,2024-12,50674.03474261301,rolled_forward
-Client5,WisdomTree Global Quality Dividend Growth,2023-01,16233.865708491792,reported
-Client5,WisdomTree Global Quality Dividend Growth,2023-02,12852.16833178332,reported
+Client5,WisdomTree Global Quality Dividend Growth,2023-01,16233.86570849179,reported
+Client5,WisdomTree Global Quality Dividend Growth,2023-02,12852.168331783323,reported
 Client5,WisdomTree Global Quality Dividend Growth,2023-03,12854.364568174582,reported
-Client5,WisdomTree Global Quality Dividend Growth,2023-04,12801.11990216132,reported
-Client5,WisdomTree Global Quality Dividend Growth,2023-05,11953.655845512905,reported
-Client5,WisdomTree Global Quality Dividend Growth,2023-06,10553.136373023968,reported
-Client5,WisdomTree Global Quality Dividend Growth,2023-07,11785.151159263529,revised
+Client5,WisdomTree Global Quality Dividend Growth,2023-04,12801.119902161317,reported
+Client5,WisdomTree Global Quality Dividend Growth,2023-05,11953.655845512907,reported
+Client5,WisdomTree Global Quality Dividend Growth,2023-06,10553.136373023965,reported
+Client5,WisdomTree Global Quality Dividend Growth,2023-07,11785.151159263532,revised
 Client5,WisdomTree Global Quality Dividend Growth,2023-08,10958.53461979686,revised
-Client5,WisdomTree Global Quality Dividend Growth,2023-09,8302.63421257232,reported
-Client5,WisdomTree Global Quality Dividend Growth,2023-10,8137.220528666571,reported
-Client5,WisdomTree Global Quality Dividend Growth,2023-11,7282.188384175124,reported
+Client5,WisdomTree Global Quality Dividend Growth,2023-09,8302.634212572317,reported
+Client5,WisdomTree Global Quality Dividend Growth,2023-10,8137.220528666573,reported
+Client5,WisdomTree Global Quality Dividend Growth,2023-11,7282.188384175121,reported
 Client5,WisdomTree Global Quality Dividend Growth,2023-12,8654.416928848594,revised
-Client5,WisdomTree Global Quality Dividend Growth,2024-01,8105.472487094554,revised
-Client5,WisdomTree Global Quality Dividend Growth,2024-02,6901.009901465846,revised
-Client5,WisdomTree Global Quality Dividend Growth,2024-03,6961.248499141,reported
-Client5,WisdomTree Global Quality Dividend Growth,2024-04,6299.003622790287,revised
-Client5,WisdomTree Global Quality Dividend Growth,2024-05,5669.589271928196,reported
-Client5,WisdomTree Global Quality Dividend Growth,2024-06,5174.663492704287,reported
+Client5,WisdomTree Global Quality Dividend Growth,2024-01,8105.472487094555,revised
+Client5,WisdomTree Global Quality Dividend Growth,2024-02,6901.009901465847,revised
+Client5,WisdomTree Global Quality Dividend Growth,2024-03,6961.248499141002,reported
+Client5,WisdomTree Global Quality Dividend Growth,2024-04,6299.003622790288,revised
+Client5,WisdomTree Global Quality Dividend Growth,2024-05,5669.589271928197,reported
+Client5,WisdomTree Global Quality Dividend Growth,2024-06,5174.663492704289,reported
 Client5,WisdomTree Global Quality Dividend Growth,2024-07,6679.902435219588,reported
 Client5,WisdomTree Global Quality Dividend Growth,2024-08,6739.850455800247,zero_revised
 Client5,WisdomTree Global Quality Dividend Growth,2024-09,5847.978564173652,zero_revised
-Client5,WisdomTree Global Quality Dividend Growth,2024-10,5620.137528670579,reported
+Client5,WisdomTree Global Quality Dividend Growth,2024-10,5620.13752867058,reported
 Client5,WisdomTree Global Quality Dividend Growth,2024-11,,zero_review
 Client5,WisdomTree Global Quality Dividend Growth,2024-12,,zero_review
 Client5,WisdomTree Cloud Computing UCITS ETF,2023-01,598556.1624299062,reported
 Client5,WisdomTree Cloud Computing UCITS ETF,2023-02,564901.2943266903,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2023-03,575820.5553696392,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2023-04,554434.6279871472,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2023-03,575820.555369639,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2023-04,554434.6279871471,reported
 Client5,WisdomTree Cloud Computing UCITS ETF,2023-05,494767.62400718295,reported
 Client5,WisdomTree Cloud Computing UCITS ETF,2023-06,529731.9546106406,revised
-Client5,WisdomTree Cloud Computing UCITS ETF,2023-07,523813.35344299575,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2023-08,452862.4515427037,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2023-09,373762.0391615222,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2023-10,348571.4611250317,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2023-11,307793.4610659826,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2023-12,335268.1061729607,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2024-01,319796.000650513,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2023-07,523813.3534429958,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2023-08,452862.4515427038,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2023-09,373762.0391615221,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2023-10,348571.46112503175,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2023-11,307793.4610659825,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2023-12,335268.10617296066,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2024-01,319796.00065051304,reported
 Client5,WisdomTree Cloud Computing UCITS ETF,2024-02,297066.230514399,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2024-03,304755.1350830743,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2024-03,304755.13508307433,reported
 Client5,WisdomTree Cloud Computing UCITS ETF,2024-04,272921.35627966095,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2024-05,241687.1071811266,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2024-06,208181.752499042,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2024-07,222014.09406655678,revised
-Client5,WisdomTree Cloud Computing UCITS ETF,2024-08,174123.8334519446,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2024-09,153711.60034965916,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2024-10,152805.71150847437,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2024-11,144902.5010734856,reported
-Client5,WisdomTree Cloud Computing UCITS ETF,2024-12,152658.1851133655,rolled_forward
+Client5,WisdomTree Cloud Computing UCITS ETF,2024-05,241687.10718112663,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2024-06,208181.75249904196,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2024-07,222014.09406655686,revised
+Client5,WisdomTree Cloud Computing UCITS ETF,2024-08,174123.83345194464,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2024-09,153711.6003496591,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2024-10,152805.71150847434,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2024-11,144902.50107348562,reported
+Client5,WisdomTree Cloud Computing UCITS ETF,2024-12,152658.18511336553,rolled_forward

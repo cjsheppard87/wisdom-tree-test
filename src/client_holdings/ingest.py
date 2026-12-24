@@ -18,7 +18,9 @@ INPUT_PATH = DATA_PATH / FILENAME
 
 def _load_sheet(path: str | Path, sheet_name: str) -> pd.DataFrame:
     """Read one sheet with every cell kept as its raw value."""
-    return pd.read_excel(path, sheet_name=sheet_name, dtype=object)
+    df = pd.read_excel(path, sheet_name=sheet_name, dtype=object)
+    logger.debug("Read sheet %r: %d rows x %d columns", sheet_name, *df.shape)
+    return df
 
 
 def load_nav(
@@ -33,7 +35,10 @@ def load_nav(
     Returns:
         The sheet as read, every column ``object``. ``clean_nav`` parses it.
     """
-    return _load_sheet(path, sheet_name)
+    logger.info("Loading NAV from sheet %r in %s", sheet_name, Path(path).name)
+    df = _load_sheet(path, sheet_name)
+    logger.info("Loaded %d NAV rows", len(df))
+    return df
 
 
 def _list_client_sheets(path: str | Path) -> list[str]:
@@ -69,9 +74,15 @@ def load_holdings(path: str | Path = INPUT_PATH) -> pd.DataFrame:
         Columns ``ticker``, ``date`` (raw header text), ``shares`` (raw) and
         ``sheet_name``, sorted by sheet name. ``clean_holdings`` parses them.
     """
+    logger.info("Loading holdings from %s", Path(path).name)
     sheet_names = _list_client_sheets(path)
+    if not sheet_names:
+        logger.warning("No sheets starting with 'Client' found in %s", path)
+    else:
+        logger.info("Found %d client sheets", len(sheet_names))
     dfs = [_load_holdings_sheet(path, sheet_name) for sheet_name in sheet_names]
     df = pd.concat(dfs, ignore_index=True)
+    logger.info("Loaded %d holdings rows", len(df))
     return df.sort_values(["sheet_name"]).reset_index(drop=True)
 
 

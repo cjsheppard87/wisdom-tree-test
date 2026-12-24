@@ -52,3 +52,8 @@ WCLD_STOCK_SPLIT: StockSplit = {
 
 # Report Date (Quarterly)
 REPORT_DATE = "2024-12-31"
+
+
+# NAV constants
+NAV_RESCALE_THRESHOLD = 1
+NAV_RESCALE_MULTIPLIER = 100

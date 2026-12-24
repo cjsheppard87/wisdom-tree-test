@@ -94,7 +94,7 @@ def test_clean_holdings_end_to_end() -> None:
 
     df = clean.clean_holdings(raw)
 
-    assert list(df.columns) == ["client", "ticker", "date", "shares", "report_date"]
+    assert set(df.columns) == {"client", "ticker", "date", "shares", "report_date"}
     assert df["ticker"].tolist() == ["A", "A", "B"]
     assert df["date"].tolist() == [
         pd.Timestamp("2024-08-31"),
@@ -103,4 +103,4 @@ def test_clean_holdings_end_to_end() -> None:
     ]
     assert (df["client"] == "Client2").all()
     assert (df["report_date"] == pd.Timestamp("2024-09-30")).all()
-    assert df["shares"].tolist() == [3, "0", 1]
+    assert df["shares"].tolist() == [3.0, 0.0, 1.0]

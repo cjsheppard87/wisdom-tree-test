@@ -1,12 +1,15 @@
 """Clean raw NAV and holdings tables: column names, types, dates and NAV scale."""
 
+import logging
 import re
 
 import numpy as np
 import pandas as pd
 
-NAV_RESCALE_THRESHOLD = 1
-NAV_RESCALE_MULTIPLIER = 100
+from client_holdings.config import NAV_RESCALE_MULTIPLIER, NAV_RESCALE_THRESHOLD
+from client_holdings.schema import HOLDINGS_SCHEMA, NAV_SCHEMA
+
+logger = logging.getLogger(__name__)
 
 
 def _parse_holdings_date(df_series: pd.Series) -> pd.Series:
@@ -31,12 +34,37 @@ def clean_holdings(df: pd.DataFrame) -> pd.DataFrame:
 
     Parses header dates and adds ``client`` and ``report_date`` from the sheet
     name. Returns ``client``, ``ticker``, ``date``, ``shares`` and ``report_date``,
-    sorted by client, ticker and date. Shares are left as they are.
+    sorted by client, ticker and date. Validated against ``HOLDINGS_SCHEMA``
+    (shares are cast to float; zeros are kept).
     """
-    df["date"] = _parse_holdings_date(df["date"])
+    logger.info("Cleaning %d holdings rows", len(df))
+    raw_dates = df["date"]
+    df["date"] = _parse_holdings_date(raw_dates)
+    iso = pd.to_datetime(raw_dates, format="%Y-%m-%d", errors="coerce")
+    day_first = iso.isna() & df["date"].notna()
+    if day_first.any():
+        logger.info(
+            "Read %d holdings dates as YYYY-DD-MM in sheets %s",
+            day_first.sum(),
+            sorted(df.loc[day_first, "sheet_name"].unique()),
+        )
+    unparsed = df["date"].isna()
+    if unparsed.any():
+        logger.warning(
+            "%d holdings dates could not be parsed, e.g. %r",
+            unparsed.sum(),
+            raw_dates[unparsed].iloc[0],
+        )
     df = _get_client_and_report_date(df)
     df = df.sort_values(["client", "ticker", "date"]).reset_index(drop=True)
-    return df[["client", "ticker", "date", "shares", "report_date"]]
+    df = HOLDINGS_SCHEMA.validate(df)
+    logger.info(
+        "Cleaned holdings: %d rows, %d clients, %d reports",
+        len(df),
+        df["client"].nunique(),
+        df["report_date"].nunique(),
+    )
+    return df
 
 
 def _to_snake_case(name: object) -> str:
@@ -48,11 +76,6 @@ def _to_snake_case(name: object) -> str:
 def _columns_to_snake_case(df: pd.DataFrame) -> pd.DataFrame:
     """Rename every column to snake_case."""
     return df.rename(columns=_to_snake_case)
-
-
-def _parse_wt_id(df_series: pd.Series) -> pd.Series:
-    """Convert WT IDs to nullable integers (``Int64``)."""
-    return df_series.astype("Int64")
 
 
 def _parse_nav_date(df_series: pd.Series) -> pd.Series:
@@ -81,9 +104,43 @@ def clean_nav(df: pd.DataFrame) -> pd.DataFrame:
 
     Renames headers to snake_case, parses WT IDs and dates, and adds
     ``nav_cleaned`` with 1/100-scale NAVs fixed. Sorted by ``wt_id`` and ``date``.
+    Validated against ``NAV_SCHEMA`` (NAVs are cast to float).
     """
+    logger.info("Cleaning %d NAV rows", len(df))
     df = _columns_to_snake_case(df)
-    df["wt_id"] = _parse_wt_id(df["wt_id"])
-    df["date"] = _parse_nav_date(df["date"])
+    raw_dates = df["date"]
+    df["date"] = _parse_nav_date(raw_dates)
+    month_first = pd.to_datetime(raw_dates, format="%m/%d/%Y", errors="coerce")
+    day_first = month_first.isna() & df["date"].notna()
+    if day_first.any():
+        logger.info(
+            "Read %d NAV dates as DD/MM/YYYY, e.g. %r",
+            day_first.sum(),
+            raw_dates[day_first].iloc[0],
+        )
+    unparsed = df["date"].isna()
+    if unparsed.any():
+        logger.warning(
+            "%d NAV dates could not be parsed, e.g. %r",
+            unparsed.sum(),
+            raw_dates[unparsed].iloc[0],
+        )
     df = _rescale_small_navs(df)
-    return df.sort_values(["wt_id", "date"])
+    rescaled = df["nav_cleaned"].ne(df["nav"])
+    if rescaled.any():
+        logger.info(
+            "Rescaled %d NAVs below %s by x%s",
+            rescaled.sum(),
+            NAV_RESCALE_THRESHOLD,
+            NAV_RESCALE_MULTIPLIER,
+        )
+    df = df.sort_values(["wt_id", "date"])
+    df = NAV_SCHEMA.validate(df)
+    logger.info(
+        "Cleaned NAV: %d rows, %d WT IDs, %s to %s",
+        len(df),
+        df["wt_id"].nunique(),
+        df["date"].min().date(),
+        df["date"].max().date(),
+    )
+    return df

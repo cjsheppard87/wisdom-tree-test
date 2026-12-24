@@ -5,9 +5,11 @@ Usage:
     python -m client_holdings.pipeline --report-date 2024-12-31
 
 If no report date is given, ``REPORT_DATE`` from ``config`` is used.
+Progress is logged to the terminal; add ``--verbose`` for per-sheet detail.
 """
 
 import argparse
+import logging
 import re
 from datetime import date
 
@@ -47,9 +49,9 @@ def run(report_date: str) -> None:
     save_figures(df_revenue, metric="revenue")
     save_figures(df_net_flow, metric="netflow")
 
-    print("aum:" + str(df_aum.aum.sum()))
-    print("rev:" + str(df_revenue.revenue.sum()))
-    print("net:" + str(df_net_flow.net_flow.sum()))
+    print("aum:" + str(df_aum.aum_usd.sum()))
+    print("rev:" + str(df_revenue.revenue_usd.sum()))
+    print("net:" + str(df_net_flow.net_flow_usd.sum()))
 
 
 QUARTER_ENDS = {(3, 31), (6, 30), (9, 30), (12, 31)}
@@ -74,7 +76,7 @@ def report_date_arg(value: str) -> str:
 
 
 def main() -> None:
-    """Parse the report date from the command line and run the pipeline."""
+    """Parse the command line, set up logging and run the pipeline."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument(
         "--report-date",
@@ -83,7 +85,15 @@ def main() -> None:
         metavar="YYYY-MM-DD",
         help=f"Report date as YYYY-MM-DD (default: {REPORT_DATE})",
     )
+    parser.add_argument(
+        "-v", "--verbose", action="store_true", help="Show debug-level logs"
+    )
     args = parser.parse_args()
+    logging.basicConfig(
+        level=logging.DEBUG if args.verbose else logging.INFO,
+        format="%(asctime)s %(levelname)-7s %(name)s: %(message)s",
+        datefmt="%H:%M:%S",
+    )
     run(args.report_date)
 
 

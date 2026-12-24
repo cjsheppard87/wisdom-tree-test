@@ -1,9 +1,14 @@
 """Accrue revenue daily from holdings, NAV and expense ratio, then sum to months."""
 
+import logging
+
 import numpy as np
 import pandas as pd
 
 from client_holdings.config import EXPENSE_RATIO_CHANGES
+from client_holdings.schema import REVENUE_SCHEMA
+
+logger = logging.getLogger(__name__)
 
 
 def _map_daily_holdings(
@@ -44,9 +49,22 @@ def _apply_expense_ratio_changes(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def _calculate_daily_revenue(df: pd.DataFrame) -> pd.DataFrame:
-    """Daily revenue = shares x NAV x expense ratio / days in the year."""
+    """Add ``daily_revenue_usd`` = shares x NAV x expense ratio / days in year.
+
+    Units:
+
+    * ``shares``: number of shares held at that month's month-end, applied to
+      every day of the month (WCLD on a post-split basis).
+    * ``nav_cleaned``: NAV per share on that calendar day, in the fund's
+      currency (the workbook does not state which). ASSUMPTION: USD.
+    * ``expense_ratio``: annual fee as a decimal fraction of AUM
+      (e.g. 0.0049 = 0.49% a year).
+    * days: days in that day's calendar year (365, or 366 in a leap year).
+    * ``daily_revenue_usd``: fee earned for that one day, in the same currency as
+      ``nav_cleaned``. ASSUMPTION: USD.
+    """
     days_in_year = np.where(df["date"].dt.is_leap_year, 366, 365)
-    df["daily_revenue"] = (
+    df["daily_revenue_usd"] = (
         df["shares"] * df["nav_cleaned"] * df["expense_ratio"] / days_in_year
     )
     return df
@@ -61,11 +79,11 @@ def _calculate_monthly_revenue(df: pd.DataFrame) -> pd.DataFrame:
         ["client", "ticker", "wt_id", "product_name", "month", "holdings_status"],
         as_index=False,
     ).agg(
-        revenue=("daily_revenue", "sum"),
-        revenue_days=("daily_revenue", "count"),
+        revenue_usd=("daily_revenue_usd", "sum"),
+        revenue_days=("daily_revenue_usd", "count"),
         days=("date", "count"),
     )
-    df["revenue"] = df["revenue"].mask(df["revenue_days"].eq(0))
+    df["revenue_usd"] = df["revenue_usd"].mask(df["revenue_days"].eq(0))
     df["date"] = df["month"].dt.to_timestamp(how="end").dt.normalize()
     return df
 
@@ -84,11 +102,14 @@ def monthly_revenue(
         df_nav: ``transform_nav`` output (one NAV per calendar day).
 
     Returns:
-        Columns ``client``, ``product_name``, ``month``, ``revenue`` and
+        Columns ``client``, ``product_name``, ``month``, ``revenue_usd`` and
         ``holdings_status``.
     """
     df = _map_daily_holdings(df_holdings, df_product, df_nav)
     df = _apply_expense_ratio_changes(df)
     df = _calculate_daily_revenue(df)
     df = _calculate_monthly_revenue(df)
-    return df[["client", "product_name", "month", "revenue", "holdings_status"]]
+    df = df[["client", "product_name", "month", "revenue_usd", "holdings_status"]]
+    df = REVENUE_SCHEMA.validate(df)
+    logger.info("Calculated revenue for %d rows", len(df))
+    return df

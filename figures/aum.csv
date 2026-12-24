@@ -1,4 +1,4 @@
-client,product_name,month,aum,holdings_status
+client,product_name,month,aum_usd,holdings_status
 Client1,WisdomTree Brent Crude Oil,2023-01-31,20089647004.412537,reported
 Client1,WisdomTree Brent Crude Oil,2023-02-28,18068502534.431793,reported
 Client1,WisdomTree Brent Crude Oil,2023-03-31,17211174049.12055,reported
