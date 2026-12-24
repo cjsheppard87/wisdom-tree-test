@@ -6,14 +6,14 @@ import pandas as pd
 def _map_product(df_holdings: pd.DataFrame, df_product: pd.DataFrame) -> pd.DataFrame:
     """Add ``wt_id`` and ``product_name`` by ``ticker``; rename shares column."""
     df = df_holdings[
-        ["client", "ticker", "date", "value_cleaned", "value_status"]
+        ["client", "ticker", "date", "shares_cleaned", "holdings_status"]
     ].merge(
         df_product[["ticker", "wt_id", "product_name"]],
         on="ticker",
         how="left",
         validate="many_to_one",
     )
-    return df.rename(columns={"value_cleaned": "shares"}).astype({"shares": "float64"})
+    return df.rename(columns={"shares_cleaned": "shares"}).astype({"shares": "float64"})
 
 
 def _add_previous_shares(df: pd.DataFrame) -> pd.DataFrame:
@@ -44,7 +44,8 @@ def monthly_net_flow(
         df_nav: ``transform_nav`` output.
 
     Returns:
-        Columns ``client``, ``product_name``, ``month``, ``net_flow`` and ``status``.
+        Columns ``client``, ``product_name``, ``month``, ``net_flow`` and
+        ``holdings_status``.
     """
     df = _map_product(df_holdings, df_product)
     df = _add_previous_shares(df)
@@ -56,13 +57,13 @@ def monthly_net_flow(
         validate="many_to_one",
     )
     df = _calculate_net_flow(df)
-    df = df.rename(columns={"date": "month", "value_status": "status"})
+    df = df.rename(columns={"date": "month"})
     return df[
         [
             "client",
             "product_name",
             "month",
             "net_flow",
-            "status",
+            "holdings_status",
         ]
     ].reset_index(drop=True)

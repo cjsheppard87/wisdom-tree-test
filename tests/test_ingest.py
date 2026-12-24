@@ -59,11 +59,11 @@ def test_load_holdings_stacks_sheets_in_long_format(workbook: Path) -> None:
     """One row per sheet, ticker and month column, tagged with its sheet name."""
     holdings = ingest.load_holdings(workbook)
 
-    assert list(holdings.columns) == ["ticker", "date", "value", "sheet_name"]
+    assert list(holdings.columns) == ["ticker", "date", "shares", "sheet_name"]
     assert len(holdings) == 2 * 2 + 1 * 2
     assert set(holdings["sheet_name"]) == {"Client1_2024-03-31", "Client2_2024-09-30"}
 
-    crud = holdings[holdings["ticker"] == "CRUD"].set_index("date")["value"]
+    crud = holdings[holdings["ticker"] == "CRUD"].set_index("date")["shares"]
     assert crud.to_dict() == {"2024-02-29": 0, "2024-03-31": 200}
 
 
@@ -104,12 +104,12 @@ def test_load_holdings_on_empty_client_list_raises(tmp_path: Path) -> None:
 
 
 def test_transpose_holdings_melts_month_columns() -> None:
-    """Each month column becomes a row of ticker, date and value."""
+    """Each month column becomes a row of ticker, date and shares."""
     wide = pd.DataFrame({"ticker": ["A"], "2024-01-31": [1], "2024-02-29": [2]})
 
     long = ingest._transpose_holdings(wide)
 
     assert long.to_dict("records") == [
-        {"ticker": "A", "date": "2024-01-31", "value": 1},
-        {"ticker": "A", "date": "2024-02-29", "value": 2},
+        {"ticker": "A", "date": "2024-01-31", "shares": 1},
+        {"ticker": "A", "date": "2024-02-29", "shares": 2},
     ]

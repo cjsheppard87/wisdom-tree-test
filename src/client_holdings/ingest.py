@@ -48,7 +48,7 @@ def _list_client_sheets(path: str | Path) -> list[str]:
 
 def _transpose_holdings(df: pd.DataFrame) -> pd.DataFrame:
     """Reshape a holdings sheet to one row per ticker and month-end column."""
-    return df.melt(id_vars="ticker", var_name="date", value_name="value")
+    return df.melt(id_vars="ticker", var_name="date", value_name="shares")
 
 
 def _load_holdings_sheet(path: str | Path, sheet_name: str) -> pd.DataFrame:
@@ -66,7 +66,7 @@ def load_holdings(path: str | Path = INPUT_PATH) -> pd.DataFrame:
         path: Path to the partner workbook.
 
     Returns:
-        Columns ``ticker``, ``date`` (raw header text), ``value`` (raw) and
+        Columns ``ticker``, ``date`` (raw header text), ``shares`` (raw) and
         ``sheet_name``, sorted by sheet name. ``clean_holdings`` parses them.
     """
     sheet_names = _list_client_sheets(path)

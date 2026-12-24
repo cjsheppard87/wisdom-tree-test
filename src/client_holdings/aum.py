@@ -4,8 +4,8 @@ import pandas as pd
 
 
 def _calculate_aum(df: pd.DataFrame) -> pd.DataFrame:
-    """Add ``aum`` = shares (``value_cleaned``) x month-end NAV (``nav_cleaned``)."""
-    df["aum"] = df["value_cleaned"] * df["nav_cleaned"]
+    """Add ``aum`` = shares (``shares_cleaned``) x month-end NAV (``nav_cleaned``)."""
+    df["aum"] = df["shares_cleaned"] * df["nav_cleaned"]
     return df
 
 
@@ -23,7 +23,8 @@ def monthly_aum(
         df_nav: ``transform_nav`` output.
 
     Returns:
-        Columns ``client``, ``product_name``, ``month``, ``aum`` and ``status``.
+        Columns ``client``, ``product_name``, ``month``, ``aum`` and
+        ``holdings_status``.
     """
     df_holdings = df_holdings.merge(
         df_product[["ticker", "product_name", "wt_id"]],
@@ -39,5 +40,5 @@ def monthly_aum(
         validate="many_to_one",
     )
     df_aum = _calculate_aum(df_holdings)
-    df_aum = df_aum.rename(columns={"date": "month", "value_status": "status"})
-    return df_aum[["client", "product_name", "month", "aum", "status"]]
+    df_aum = df_aum.rename(columns={"date": "month"})
+    return df_aum[["client", "product_name", "month", "aum", "holdings_status"]]

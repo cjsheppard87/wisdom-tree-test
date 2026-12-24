@@ -1,4 +1,4 @@
-client,product_name,month,net_flow,status
+client,product_name,month,net_flow,holdings_status
 Client1,WisdomTree Brent Crude Oil,2023-01-31,,reported
 Client1,WisdomTree Brent Crude Oil,2023-02-28,-2689298872.2094398,reported
 Client1,WisdomTree Brent Crude Oil,2023-03-31,-1480803807.9250941,reported

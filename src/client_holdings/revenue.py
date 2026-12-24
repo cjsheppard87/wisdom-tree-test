@@ -14,7 +14,7 @@ def _map_daily_holdings(
     Joins products on ``ticker`` and the daily NAV on ``wt_id`` and month.
     """
     df = df_holdings[
-        ["client", "ticker", "date", "value_cleaned", "value_status"]
+        ["client", "ticker", "date", "shares_cleaned", "holdings_status"]
     ].merge(
         df_product[["ticker", "wt_id", "product_name", "expense_ratio"]],
         on="ticker",
@@ -22,7 +22,7 @@ def _map_daily_holdings(
         validate="many_to_one",
     )
     df["month"] = df["date"].dt.to_period("M")
-    df = df.drop(columns="date").rename(columns={"value_cleaned": "shares"})
+    df = df.drop(columns="date").rename(columns={"shares_cleaned": "shares"})
     df["shares"] = df["shares"].astype("float64")
 
     df_nav_daily = df_nav_daily.assign(month=df_nav_daily["date"].dt.to_period("M"))
@@ -58,7 +58,7 @@ def _calculate_monthly_revenue(df: pd.DataFrame) -> pd.DataFrame:
     A month with no daily revenue (null shares) gets null revenue, not 0.
     """
     df = df.groupby(
-        ["client", "ticker", "wt_id", "product_name", "month", "value_status"],
+        ["client", "ticker", "wt_id", "product_name", "month", "holdings_status"],
         as_index=False,
     ).agg(
         revenue=("daily_revenue", "sum"),
@@ -84,11 +84,11 @@ def monthly_revenue(
         df_nav: ``transform_nav`` output (one NAV per calendar day).
 
     Returns:
-        Columns ``client``, ``product_name``, ``month``, ``revenue`` and ``status``.
+        Columns ``client``, ``product_name``, ``month``, ``revenue`` and
+        ``holdings_status``.
     """
     df = _map_daily_holdings(df_holdings, df_product, df_nav)
     df = _apply_expense_ratio_changes(df)
     df = _calculate_daily_revenue(df)
     df = _calculate_monthly_revenue(df)
-    df = df.rename(columns={"value_status": "status"})
-    return df[["client", "product_name", "month", "revenue", "status"]]
+    return df[["client", "product_name", "month", "revenue", "holdings_status"]]

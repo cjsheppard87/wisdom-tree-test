@@ -32,11 +32,11 @@ def test_net_flow_is_share_change_times_month_end_nav(
         "product_name",
         "month",
         "net_flow",
-        "status",
+        "holdings_status",
     ]
     assert pd.isna(out["net_flow"].iloc[0])
     assert out["net_flow"].iloc[1:].tolist() == pytest.approx([10.0, -9.0])
-    assert out["status"].tolist() == ["reported", "reported", "revised"]
+    assert out["holdings_status"].tolist() == ["reported", "reported", "revised"]
 
 
 def test_net_flow_is_per_client_and_product(product, make_nav, make_holdings) -> None:

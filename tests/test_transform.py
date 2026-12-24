@@ -27,7 +27,7 @@ def report(
             "client": client,
             "ticker": ticker,
             "date": months,
-            "value": pd.Series(values, dtype=object),
+            "shares": pd.Series(values, dtype=object),
             "report_date": pd.Timestamp(report_date),
         }
     )
@@ -61,7 +61,7 @@ def test_interior_single_and_double_zeros_are_dropouts() -> None:
         "zero_dropout",
         None,
     ]
-    assert df["value_cleaned"].isna().sum() == 3
+    assert df["shares_cleaned"].isna().sum() == 3
 
 
 def test_interior_run_of_three_zeros_is_review() -> None:
@@ -69,7 +69,7 @@ def test_interior_run_of_three_zeros_is_review() -> None:
     df = transform._classify_zeros(report("2024-05-31", "2024-01-31", [5, 0, 0, 0, 5]))
 
     assert zero_status(df) == [None, "zero_review", "zero_review", "zero_review", None]
-    assert df["value_cleaned"].isna().sum() == 3
+    assert df["shares_cleaned"].isna().sum() == 3
 
 
 def test_zeros_touching_report_edges_are_review() -> None:
@@ -77,7 +77,7 @@ def test_zeros_touching_report_edges_are_review() -> None:
     df = transform._classify_zeros(report("2024-05-31", "2024-01-31", [0, 5, 5, 0, 0]))
 
     assert zero_status(df) == ["zero_review", None, None, "zero_review", "zero_review"]
-    assert df["value_cleaned"].isna().sum() == 3
+    assert df["shares_cleaned"].isna().sum() == 3
 
 
 def test_text_zero_counts_as_zero() -> None:
@@ -85,7 +85,7 @@ def test_text_zero_counts_as_zero() -> None:
     df = transform._classify_zeros(report("2024-03-31", "2024-01-31", [5, "0", "7"]))
 
     assert zero_status(df) == [None, "zero_dropout", None]
-    assert df["value_cleaned"].tolist()[2] == 7
+    assert df["shares_cleaned"].tolist()[2] == 7
 
 
 def test_zero_in_two_reports_is_confirmed() -> None:
@@ -101,7 +101,7 @@ def test_zero_in_two_reports_is_confirmed() -> None:
 
     feb = df[df["date"] == pd.Timestamp("2024-02-29")]
     assert set(feb["zero_status"]) == {"zero_confirmed"}
-    assert feb["value_cleaned"].tolist() == [0, 0]
+    assert feb["shares_cleaned"].tolist() == [0, 0]
 
 
 def test_zero_run_across_report_edge_is_confirmed() -> None:
@@ -123,7 +123,7 @@ def test_zero_run_across_report_edge_is_confirmed() -> None:
         None,
         None,
     ]
-    assert df["value_cleaned"].isna().sum() == 0
+    assert df["shares_cleaned"].isna().sum() == 0
 
 
 def test_zero_checks_are_per_ticker() -> None:
@@ -146,11 +146,11 @@ def test_zero_checks_are_per_ticker() -> None:
 
 def test_split_adjusts_only_wcld_values() -> None:
     """WCLD holdings are multiplied by the split ratio; other tickers are not."""
-    df = pd.DataFrame({"ticker": ["WCLD", "X"], "value_cleaned": [10.0, 10.0]})
+    df = pd.DataFrame({"ticker": ["WCLD", "X"], "shares_cleaned": [10.0, 10.0]})
 
     out = transform._split_adjusted_wcld_values(df)
 
-    assert out["value_cleaned"].tolist() == [10.0 * WCLD_STOCK_SPLIT["ratio"], 10.0]
+    assert out["shares_cleaned"].tolist() == [10.0 * WCLD_STOCK_SPLIT["ratio"], 10.0]
 
 
 def test_filter_reports_keeps_reports_up_to_date() -> None:
@@ -178,7 +178,7 @@ def test_latest_report_wins_and_changes_are_revised() -> None:
 
     out = transform.transform_holdings(df, "2024-06-30")
 
-    assert by_month(out, "value_cleaned") == {
+    assert by_month(out, "shares_cleaned") == {
         "2024-01": 10,
         "2024-02": 10,
         "2024-03": 12,
@@ -186,7 +186,7 @@ def test_latest_report_wins_and_changes_are_revised() -> None:
         "2024-05": 12,
         "2024-06": 12,
     }
-    assert by_month(out, "value_status") == {
+    assert by_month(out, "holdings_status") == {
         "2024-01": "reported",
         "2024-02": "reported",
         "2024-03": "revised",
@@ -208,8 +208,8 @@ def test_null_in_latest_report_is_brought_forward() -> None:
     out = transform.transform_holdings(df, "2024-06-30")
 
     mar = out[out["date"] == pd.Timestamp("2024-03-31")].iloc[0]
-    assert mar["value_cleaned"] == 10
-    assert mar["value_status"] == "brought forward"
+    assert mar["shares_cleaned"] == 10
+    assert mar["holdings_status"] == "brought forward"
 
 
 def test_missing_month_is_rolled_forward() -> None:
@@ -219,8 +219,8 @@ def test_missing_month_is_rolled_forward() -> None:
     )
 
     mar = out[out["date"] == pd.Timestamp("2024-03-31")].iloc[0]
-    assert mar["value_cleaned"] == 11
-    assert mar["value_status"] == "rolled_forward"
+    assert mar["shares_cleaned"] == 11
+    assert mar["holdings_status"] == "rolled_forward"
 
 
 def test_nulled_zero_replaced_by_earlier_report_is_zero_revised() -> None:
@@ -235,8 +235,8 @@ def test_nulled_zero_replaced_by_earlier_report_is_zero_revised() -> None:
     out = transform.transform_holdings(df, "2024-06-30")
 
     mar = out[out["date"] == pd.Timestamp("2024-03-31")].iloc[0]
-    assert mar["value_cleaned"] == 10
-    assert mar["value_status"] == "zero_revised"
+    assert mar["shares_cleaned"] == 10
+    assert mar["holdings_status"] == "zero_revised"
 
 
 def test_dropout_is_renamed_zero_revised() -> None:
@@ -246,8 +246,8 @@ def test_dropout_is_renamed_zero_revised() -> None:
     )
 
     feb = out[out["date"] == pd.Timestamp("2024-02-29")].iloc[0]
-    assert feb["value_status"] == "zero_revised"
-    assert feb["value_cleaned"] == 10
+    assert feb["holdings_status"] == "zero_revised"
+    assert feb["shares_cleaned"] == 10
 
 
 def test_confirmed_zero_is_reported_as_zero() -> None:
@@ -262,8 +262,8 @@ def test_confirmed_zero_is_reported_as_zero() -> None:
     out = transform.transform_holdings(df, "2024-06-30")
 
     feb = out[out["date"] == pd.Timestamp("2024-02-29")].iloc[0]
-    assert feb["value_cleaned"] == 0
-    assert feb["value_status"] == "reported"
+    assert feb["shares_cleaned"] == 0
+    assert feb["holdings_status"] == "reported"
 
 
 def test_unreplaced_zero_stays_null_and_blocks_roll_forward() -> None:
@@ -272,14 +272,14 @@ def test_unreplaced_zero_stays_null_and_blocks_roll_forward() -> None:
         report("2024-04-30", "2024-01-31", [10, 10, 0, 0]), "2024-05-31"
     )
 
-    assert by_month(out, "value_status") == {
+    assert by_month(out, "holdings_status") == {
         "2024-01": "reported",
         "2024-02": "reported",
         "2024-03": "zero_review",
         "2024-04": "zero_review",
         "2024-05": "zero_review",
     }
-    assert out["value_cleaned"].isna().tolist() == [False, False, True, True, True]
+    assert out["shares_cleaned"].isna().tolist() == [False, False, True, True, True]
 
 
 def test_transform_holdings_fills_grid_for_every_client_and_ticker() -> None:
@@ -295,7 +295,7 @@ def test_transform_holdings_fills_grid_for_every_client_and_ticker() -> None:
 
     assert len(out) == 2 * 2 * 3
     assert not out.duplicated(transform.KEYS).any()
-    assert set(out.columns) >= {*transform.KEYS, "value_cleaned", "value_status"}
+    assert set(out.columns) >= {*transform.KEYS, "shares_cleaned", "holdings_status"}
 
 
 # --- NAV --------------------------------------------------------------------

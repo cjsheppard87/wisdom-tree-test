@@ -30,13 +30,13 @@ def clean_holdings(df: pd.DataFrame) -> pd.DataFrame:
     """Clean the raw holdings.
 
     Parses header dates and adds ``client`` and ``report_date`` from the sheet
-    name. Returns ``client``, ``ticker``, ``date``, ``value`` and ``report_date``,
-    sorted by client, ticker and date. Values are left as they are.
+    name. Returns ``client``, ``ticker``, ``date``, ``shares`` and ``report_date``,
+    sorted by client, ticker and date. Shares are left as they are.
     """
     df["date"] = _parse_holdings_date(df["date"])
     df = _get_client_and_report_date(df)
     df = df.sort_values(["client", "ticker", "date"]).reset_index(drop=True)
-    return df[["client", "ticker", "date", "value", "report_date"]]
+    return df[["client", "ticker", "date", "shares", "report_date"]]
 
 
 def _to_snake_case(name: object) -> str:

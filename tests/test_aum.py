@@ -18,10 +18,16 @@ def test_aum_is_shares_times_month_end_nav(product, make_nav, make_holdings) -> 
 
     out = monthly_aum(df_holdings, product, df_nav)
 
-    assert list(out.columns) == ["client", "product_name", "month", "aum", "status"]
+    assert list(out.columns) == [
+        "client",
+        "product_name",
+        "month",
+        "aum",
+        "holdings_status",
+    ]
     assert out["aum"].tolist() == pytest.approx([50.0, 20.0])
     assert out["product_name"].tolist() == ["Product X", "Product X"]
-    assert out["status"].tolist() == ["reported", "revised"]
+    assert out["holdings_status"].tolist() == ["reported", "revised"]
     assert out["month"].tolist() == [
         pd.Timestamp("2024-01-31"),
         pd.Timestamp("2024-02-29"),
@@ -56,4 +62,4 @@ def test_null_holding_gives_null_aum(product, make_nav, make_holdings) -> None:
     out = monthly_aum(df_holdings, product, df_nav)
 
     assert out["aum"].isna().all()
-    assert out["status"].tolist() == ["zero_review"]
+    assert out["holdings_status"].tolist() == ["zero_review"]

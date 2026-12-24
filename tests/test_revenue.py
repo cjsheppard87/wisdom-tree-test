@@ -23,11 +23,11 @@ def test_revenue_sums_daily_accrual_in_leap_year(
         "product_name",
         "month",
         "revenue",
-        "status",
+        "holdings_status",
     ]
     assert out["revenue"].iloc[0] == pytest.approx(29 * 100 * 10 * 0.01 / 366)
     assert out["month"].iloc[0] == pd.Period("2024-02", freq="M")
-    assert out["status"].iloc[0] == "reported"
+    assert out["holdings_status"].iloc[0] == "reported"
 
 
 def test_revenue_uses_365_days_outside_leap_year(
@@ -101,4 +101,4 @@ def test_null_shares_give_null_revenue(product, make_nav, make_holdings) -> None
     out = monthly_revenue(df_holdings, product, df_nav)
 
     assert out["revenue"].notna().tolist() == [True, False]
-    assert out["status"].tolist() == ["reported", "zero_review"]
+    assert out["holdings_status"].tolist() == ["reported", "zero_review"]

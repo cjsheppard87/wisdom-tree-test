@@ -54,13 +54,13 @@ def make_nav() -> Callable[..., pd.DataFrame]:
 def make_holdings() -> Callable[[list[tuple]], pd.DataFrame]:
     """Return a builder for a ``transform_holdings``-shaped table.
 
-    Each row is ``(client, ticker, date, value_cleaned, value_status)``.
+    Each row is ``(client, ticker, date, shares_cleaned, holdings_status)``.
     """
 
     def build(rows: list[tuple]) -> pd.DataFrame:
         df = pd.DataFrame(
             rows,
-            columns=["client", "ticker", "date", "value_cleaned", "value_status"],
+            columns=["client", "ticker", "date", "shares_cleaned", "holdings_status"],
         )
         df["date"] = pd.to_datetime(df["date"])
         return df

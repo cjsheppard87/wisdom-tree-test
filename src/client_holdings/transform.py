@@ -1,7 +1,7 @@
 """Transform cleaned holdings and NAV ready for the metrics.
 
-Holdings: classify zeros, apply the WCLD split, then pick one value per client,
-ticker and month from overlapping reports (latest wins) and set its status.
+Holdings: classify zeros, pick one value per client, ticker and month from
+overlapping reports (latest wins), set its status, then apply the WCLD split.
 NAV: apply the WCLD split and fill to one value per calendar day.
 """
 
@@ -65,7 +65,7 @@ def _confirmed_zeros(
 
 
 def _classify_zeros(df: pd.DataFrame) -> pd.DataFrame:
-    """Give every zero a ``zero_status`` and add ``value_cleaned`` with zeros nulled.
+    """Give every zero a ``zero_status`` and add ``shares_cleaned`` with zeros nulled.
 
     Per report, client and ticker; a text ``"0"`` counts. Later rules win:
 
@@ -77,7 +77,7 @@ def _classify_zeros(df: pd.DataFrame) -> pd.DataFrame:
     keys = ["report_date", "client", "ticker"]
     df = df.sort_values([*keys, "date"]).copy()
     group = [df[k] for k in keys]
-    value = pd.to_numeric(df["value"], errors="coerce")
+    value = pd.to_numeric(df["shares"], errors="coerce")
     is_zero = value.eq(0)
 
     nonzero = (value.ne(0) & value.notna()).groupby(group)
@@ -96,17 +96,7 @@ def _classify_zeros(df: pd.DataFrame) -> pd.DataFrame:
     zero_status[_confirmed_zeros(df, is_zero, leading, trailing)] = "zero_confirmed"
 
     df["zero_status"] = zero_status
-    df["value_cleaned"] = value.mask(zero_status.isin(["zero_dropout", "zero_review"]))
-    return df
-
-
-def _split_adjusted_wcld_values(df: pd.DataFrame) -> pd.DataFrame:
-    """Multiply all WCLD holdings by the ``WCLD_STOCK_SPLIT`` ratio."""
-    df["value_cleaned"] = np.where(
-        df["ticker"] == "WCLD",
-        df["value_cleaned"] * WCLD_STOCK_SPLIT["ratio"],
-        df["value_cleaned"],
-    )
+    df["shares_cleaned"] = value.mask(zero_status.isin(["zero_dropout", "zero_review"]))
     return df
 
 
@@ -127,24 +117,24 @@ def _pick_latest_non_null(df: pd.DataFrame) -> pd.DataFrame:
     df["latest_zero_status"] = df.groupby(KEYS)["zero_status"].transform(
         lambda s: s.iloc[-1]
     )
-    last_value = df.groupby(KEYS)["value_cleaned"].ffill()
+    last_value = df.groupby(KEYS)["shares_cleaned"].ffill()
     df["previous_value"] = last_value.groupby([df[k] for k in KEYS]).shift()
-    df["has_value"] = df["value_cleaned"].notna()
+    df["has_value"] = df["shares_cleaned"].notna()
     return df.sort_values(["has_value", "report_date"]).groupby(KEYS).tail(1)
 
 
 def _assign_status(df: pd.DataFrame) -> pd.DataFrame:
-    """Set ``value_status`` and drop the helper columns.
+    """Set ``holdings_status`` and drop the helper columns.
 
     Precedence: the latest report's zero status (``"zero_dropout"``,
     ``"zero_review"``, or ``"reported"`` if confirmed), then ``"brought forward"``,
     ``"revised"`` and ``"reported"``.
     """
     zero_status = df["latest_zero_status"]
-    revised = df["previous_value"].notna() & df["value_cleaned"].ne(
+    revised = df["previous_value"].notna() & df["shares_cleaned"].ne(
         df["previous_value"]
     )
-    df["value_status"] = np.select(
+    df["holdings_status"] = np.select(
         [
             zero_status.eq("zero_dropout"),
             zero_status.eq("zero_review"),
@@ -179,13 +169,13 @@ def _fill_missing_months(
         [df["client"].unique(), df["ticker"].unique(), months], names=KEYS
     )
     df = df.set_index(KEYS).reindex(grid).reset_index()
-    df["value_status"] = df["value_status"].fillna("rolled_forward")
-    keep_null = df["value_status"].eq("zero_review") & df["value_cleaned"].isna()
+    df["holdings_status"] = df["holdings_status"].fillna("rolled_forward")
+    keep_null = df["holdings_status"].eq("zero_review") & df["shares_cleaned"].isna()
     # Each kept null starts a new block, so the fill cannot carry an earlier value
     # past it (e.g. October into December when November is a nulled zero).
     block = keep_null.groupby([df["client"], df["ticker"]]).cumsum()
-    df["value_cleaned"] = df.groupby(["client", "ticker", block])[
-        "value_cleaned"
+    df["shares_cleaned"] = df.groupby(["client", "ticker", block])[
+        "shares_cleaned"
     ].ffill()
     return df
 
@@ -197,11 +187,23 @@ def _clean_status(df: pd.DataFrame) -> pd.DataFrame:
     * ``"zero_review"`` with a value -> ``"zero_revised"``.
     * ``"rolled_forward"`` with no value -> ``"zero_review"``.
     """
-    df["value_status"] = df["value_status"].replace("zero_dropout", "zero_revised")
-    filled = df["value_status"].eq("zero_review") & df["value_cleaned"].notna()
-    df.loc[filled, "value_status"] = "zero_revised"
-    unfilled = df["value_status"].eq("rolled_forward") & df["value_cleaned"].isna()
-    df.loc[unfilled, "value_status"] = "zero_review"
+    df["holdings_status"] = df["holdings_status"].replace(
+        "zero_dropout", "zero_revised"
+    )
+    filled = df["holdings_status"].eq("zero_review") & df["shares_cleaned"].notna()
+    df.loc[filled, "holdings_status"] = "zero_revised"
+    unfilled = df["holdings_status"].eq("rolled_forward") & df["shares_cleaned"].isna()
+    df.loc[unfilled, "holdings_status"] = "zero_review"
+    return df
+
+
+def _split_adjusted_wcld_values(df: pd.DataFrame) -> pd.DataFrame:
+    """Multiply all WCLD holdings by the ``WCLD_STOCK_SPLIT`` ratio."""
+    df["shares_cleaned"] = np.where(
+        df["ticker"] == "WCLD",
+        df["shares_cleaned"] * WCLD_STOCK_SPLIT["ratio"],
+        df["shares_cleaned"],
+    )
     return df
 
 
@@ -210,7 +212,7 @@ def transform_holdings(
 ) -> pd.DataFrame:
     """Pick one holdings value per client, ticker and month from reports to a date.
 
-    Final ``value_status``:
+    Final ``holdings_status``:
 
     * ``"reported"``: from the latest report, including confirmed zeros.
     * ``"revised"``: differs from the previous report's value.
@@ -229,12 +231,12 @@ def transform_holdings(
         One row per client, ticker and month-end up to ``as_of_date``.
     """
     df = _classify_zeros(df)
-    df = _split_adjusted_wcld_values(df)
     df = _filter_reports(df, as_of_date)
     df = _pick_latest_non_null(df)
     df = _assign_status(df)
     df = _fill_missing_months(df, as_of_date)
     df = _clean_status(df)
+    df = _split_adjusted_wcld_values(df)
     return df.sort_values(KEYS).reset_index(drop=True)
 
 
