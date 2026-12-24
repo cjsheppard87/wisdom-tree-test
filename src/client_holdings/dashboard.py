@@ -55,6 +55,7 @@ def detect_columns(df: pd.DataFrame, source: str) -> dict[str, str]:
     """Find the client, product, month, status and value columns by name and type."""
 
     def one(match: list[str], role: str) -> str:
+        """Return the single column whose name contains one of ``match``."""
         found = [c for c in df.columns if any(m in c.lower() for m in match)]
         if len(found) != 1:
             raise ValueError(f"{source}: expected one {role} column, found {found}")
