@@ -1,11 +1,14 @@
 # Decision log
 
-**Note:** AI was used to verify numbers
+**Note:** AI was used to verify impact numbers.
+
+**Note:** These are assumptions only and all business logic would need to be verified with relevant stakeholders.
 
 ## Holdings and reports
 
 | # | Decision | Why | Impact if wrong |
 | --- | --- | --- | --- |
+| 0 | The first engineering assumption is that the input file for holdings will continue to be in the format that its currently in and that for the next quarterly refresh a new sheet per client would be added to the excel in keeping with the current pattern. | We can't be sure on how the next quarter is supplied. | Should quarterly reports be sent individually and not appended to the excel via a new sheet we would have to refactor the ingest process. |
 | 1 | The biggest decision was deciding that Holdings are **share counts**, and not money. I did flip-flop between shares and money but landed on the assumption that these values are shares. This decision has an impact downstream on other assumptions and calculations. | Shares ignore price moves (slope 0.001 against NAV); a money reading implies ±17.5% flows every month; brief’s wording (“how much of each product”) | Total AUM about 40× smaller ($12.1bn vs $488bn at Dec 2023); revenue and flow methods change |
 | 2 | All amounts in USD | NAV currency not stated | Every figure is in another currency; labels change and FX conversion is needed |
 | 3 | Partner never applied the WCLD 1:3 split to WCLD shares so I multiplied all WCLD shares by 3 and divided the pre-split nav prices by 3 (a recommendation I consulted with AI) | Pre-split Dec 2023 report values agree with later ones; no 3× jump Mar→Apr 2024 | If partner had adjusted then the WCLD from Apr 2024 is way overstated. Without the fix: understated by two-thirds (Client 4 Apr 2024: $21bn not $63bn). Fixing April onwards only: fake $866m inflow for Client 1 alone |
